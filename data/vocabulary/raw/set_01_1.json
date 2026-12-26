@@ -1,0 +1,301 @@
+{
+  "sourceImageNumber": 1,
+  "sourceImageFilename": "1.jpg",
+  "extractedAt": "2026-12-26T16:29:35.657Z",
+  "entries": [
+    {
+      "englishWord": "HOT",
+      "pronunciation": "HOT",
+      "uzbekTranslation": "ISSIQ",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "COLD",
+      "pronunciation": "KOLD",
+      "uzbekTranslation": "SOVUQ",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "THEY",
+      "pronunciation": "Z(SOQOV)EY",
+      "uzbekTranslation": "ULAR",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "NURSE",
+      "pronunciation": "NO'RS",
+      "uzbekTranslation": "HAMSHIRA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "TO CLOSE",
+      "pronunciation": "TU KLOS",
+      "uzbekTranslation": "YOPMOQ",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "WINDOW",
+      "pronunciation": "WINDOW",
+      "uzbekTranslation": "DERAZA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "PLEASE",
+      "pronunciation": "PLI:Z",
+      "uzbekTranslation": "ILTIMOS",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "YOU",
+      "pronunciation": "YU",
+      "uzbekTranslation": "SIZ,SEN",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "I",
+      "pronunciation": "AY",
+      "uzbekTranslation": "MEN",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "SHE",
+      "pronunciation": "SHI",
+      "uzbekTranslation": "U (QIZ BOLA U-N)",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "HE",
+      "pronunciation": "HI",
+      "uzbekTranslation": "U (O'G'IL BOLA U-N)",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "IT",
+      "pronunciation": "IT",
+      "uzbekTranslation": "U (NARSALAR U-N)",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "WE",
+      "pronunciation": "WI",
+      "uzbekTranslation": "BIZ",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "NOT",
+      "pronunciation": "NAT",
+      "uzbekTranslation": "EMAS",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "MY",
+      "pronunciation": "MAY",
+      "uzbekTranslation": "MENING",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "BROTHER",
+      "pronunciation": "BRAZ(SOQOV)ER",
+      "uzbekTranslation": "AKA-UKA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "SISTER",
+      "pronunciation": "SISTER",
+      "uzbekTranslation": "OPA-SINGIL",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "POLICEMAN",
+      "pronunciation": "POLISMEN",
+      "uzbekTranslation": "POLITSIYACHI",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "VERY",
+      "pronunciation": "VERI",
+      "uzbekTranslation": "JUDA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "TALL",
+      "pronunciation": "TOL",
+      "uzbekTranslation": "UZUN",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "TO BE AFRAID OF",
+      "pronunciation": "TU BI EFREYD OF",
+      "uzbekTranslation": "DAN QO'RQMOQ",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "DOG",
+      "pronunciation": "DOG",
+      "uzbekTranslation": "IT",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "TO BE LATE",
+      "pronunciation": "TU BI LEYT",
+      "uzbekTranslation": "KECH QOLMOQ",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "AGAIN",
+      "pronunciation": "EGEN",
+      "uzbekTranslation": "YANA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "AND",
+      "pronunciation": "END",
+      "uzbekTranslation": "VA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "GOOD",
+      "pronunciation": "GUD",
+      "uzbekTranslation": "YAXSHI",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "FRIEND",
+      "pronunciation": "FREND",
+      "uzbekTranslation": "DO'ST",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "SHOES",
+      "pronunciation": "SHU:Z",
+      "uzbekTranslation": "TUFLI",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "DIRTY",
+      "pronunciation": "DO'RTI",
+      "uzbekTranslation": "KIR, IFLOS",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "TO CLEAN",
+      "pronunciation": "TU KLIN",
+      "uzbekTranslation": "TOZALAMOQ",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "THEM",
+      "pronunciation": "Z(SOQOV)EM",
+      "uzbekTranslation": "ULARNI,ULARGA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "TO BE TIRED",
+      "pronunciation": "TU BI TAYRID",
+      "uzbekTranslation": "CHARCHAMOQ",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "BUT",
+      "pronunciation": "BAT",
+      "uzbekTranslation": "AMMO",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "TO BE HUNGRY",
+      "pronunciation": "TU BI HANGRI",
+      "uzbekTranslation": "OCH QOLMOQ",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "TO BE INTERESTED IN",
+      "pronunciation": "TU BI INTERESTED IN",
+      "uzbekTranslation": "GA QIZIQMOQ",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "POLITICS",
+      "pronunciation": "POLITIKS",
+      "uzbekTranslation": "SIYOSAT",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "AT HOME",
+      "pronunciation": "ET HOM",
+      "uzbekTranslation": "UYDA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "AT THE MOMENT",
+      "pronunciation": "ET Z(SOQOV)E MOMENT",
+      "uzbekTranslation": "AYNI PAYTDA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "AT WORK",
+      "pronunciation": "ET WORK",
+      "uzbekTranslation": "ISHDA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "THOSE",
+      "pronunciation": "Z(SOQOV)OS",
+      "uzbekTranslation": "ULAR, BULAR (UZOQDAGI)",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "PEOPLE",
+      "pronunciation": "PIPL",
+      "uzbekTranslation": "ODAMLAR",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "ENGLISH",
+      "pronunciation": "INGLISH",
+      "uzbekTranslation": "INGLIZ TILI",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "THAT",
+      "pronunciation": "Z(SOQOV)ET",
+      "uzbekTranslation": "U, O'SHA (UZOQDAGI)",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "THERE IS/ARE",
+      "pronunciation": "Z(SOQOV)ER IS/AR",
+      "uzbekTranslation": "QAYERDADIR NIMADUR BOR",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "HERE",
+      "pronunciation": "HIYR",
+      "uzbekTranslation": "SHU YERDA",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "THANK YOU",
+      "pronunciation": "S(SOQOV)ENK YU",
+      "uzbekTranslation": "RAXMAT",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "KIND",
+      "pronunciation": "KAYND",
+      "uzbekTranslation": "MEHRIBON",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "QUESTION",
+      "pronunciation": "KUESHN",
+      "uzbekTranslation": "SAVOL",
+      "confidence": "high"
+    },
+    {
+      "englishWord": "TO LOOK",
+      "pronunciation": "TU LUK",
+      "uzbekTranslation": "QARAMOQ",
+      "confidence": "high"
+    }
+  ]
+}

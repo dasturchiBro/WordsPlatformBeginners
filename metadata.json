@@ -1,0 +1,6 @@
+{
+  "name": "VOCABVERSE",
+  "description": "Enter. Explore. Learn. An immersive 3D English vocabulary and grammar learning platform for Uzbek learners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

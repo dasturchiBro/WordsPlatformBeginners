@@ -1,0 +1,1948 @@
+[
+  {
+    "normalizedEnglishWord": "policeman",
+    "occurrences": [
+      {
+        "id": "vocab_10502d2b19",
+        "englishWord": "POLICEMAN",
+        "pronunciation": "POLISMEN",
+        "uzbekTranslation": "POLITSIYACHI",
+        "sourceImageFilename": "1.jpg",
+        "sourceImageNumber": 1
+      },
+      {
+        "id": "vocab_f957459809",
+        "englishWord": "POLICEMAN",
+        "pronunciation": "POLISMEN",
+        "uzbekTranslation": "POLITSIYACHI",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_e1b2f374c0",
+        "englishWord": "POLICEMAN",
+        "pronunciation": "POLISMEN",
+        "uzbekTranslation": "POLITSIYACHI",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "player",
+    "occurrences": [
+      {
+        "id": "vocab_468bd12df4",
+        "englishWord": "PLAYER",
+        "pronunciation": "PLEYER",
+        "uzbekTranslation": "O'YINCHI",
+        "sourceImageFilename": "2.jpg",
+        "sourceImageNumber": 2
+      },
+      {
+        "id": "vocab_4890ed655c",
+        "englishWord": "PLAYER",
+        "pronunciation": "PLEYER",
+        "uzbekTranslation": "O'YINCHI",
+        "sourceImageFilename": "17.jpg",
+        "sourceImageNumber": 17
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "school",
+    "occurrences": [
+      {
+        "id": "vocab_676610c1bf",
+        "englishWord": "SCHOOL",
+        "pronunciation": "SKUL",
+        "uzbekTranslation": "MAKTAB",
+        "sourceImageFilename": "2.jpg",
+        "sourceImageNumber": 2
+      },
+      {
+        "id": "vocab_ecf058ce7f",
+        "englishWord": "SCHOOL",
+        "pronunciation": "SKUL",
+        "uzbekTranslation": "MAKTAB",
+        "sourceImageFilename": "21.jpg",
+        "sourceImageNumber": 21
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "little",
+    "occurrences": [
+      {
+        "id": "vocab_7b77acd2a5",
+        "englishWord": "LITTLE",
+        "pronunciation": "LITL",
+        "uzbekTranslation": "KAM",
+        "sourceImageFilename": "3.jpg",
+        "sourceImageNumber": 3
+      },
+      {
+        "id": "vocab_90d4d0a3c7",
+        "englishWord": "LITTLE",
+        "pronunciation": "LITL",
+        "uzbekTranslation": "KAM",
+        "sourceImageFilename": "7.jpg",
+        "sourceImageNumber": 7
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "where",
+    "occurrences": [
+      {
+        "id": "vocab_5193a78901",
+        "englishWord": "WHERE",
+        "pronunciation": "WER",
+        "uzbekTranslation": "QAYER",
+        "sourceImageFilename": "3.jpg",
+        "sourceImageNumber": 3
+      },
+      {
+        "id": "vocab_3a3119c413",
+        "englishWord": "WHERE",
+        "pronunciation": "WER",
+        "uzbekTranslation": "QAYER",
+        "sourceImageFilename": "20.jpg",
+        "sourceImageNumber": 20
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "blue",
+    "occurrences": [
+      {
+        "id": "vocab_3bbf26d5d7",
+        "englishWord": "BLUE",
+        "pronunciation": "BLU",
+        "uzbekTranslation": "KO'K",
+        "sourceImageFilename": "3.jpg",
+        "sourceImageNumber": 3
+      },
+      {
+        "id": "vocab_f9a1d5da8f",
+        "englishWord": "BLUE",
+        "pronunciation": "BLU",
+        "uzbekTranslation": "KO'K",
+        "sourceImageFilename": "21.jpg",
+        "sourceImageNumber": 21
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "from",
+    "occurrences": [
+      {
+        "id": "vocab_2075e84ae0",
+        "englishWord": "FROM",
+        "pronunciation": "FROM",
+        "uzbekTranslation": "DAN",
+        "sourceImageFilename": "3.jpg",
+        "sourceImageNumber": 3
+      },
+      {
+        "id": "vocab_af84b0466a",
+        "englishWord": "FROM",
+        "pronunciation": "FROM",
+        "uzbekTranslation": "DAN",
+        "sourceImageFilename": "9.jpg",
+        "sourceImageNumber": 9
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "seat",
+    "occurrences": [
+      {
+        "id": "vocab_3ce90a3e93",
+        "englishWord": "SEAT",
+        "pronunciation": "SIT",
+        "uzbekTranslation": "O'RINDIQ",
+        "sourceImageFilename": "3.jpg",
+        "sourceImageNumber": 3
+      },
+      {
+        "id": "vocab_b2671267a3",
+        "englishWord": "SEAT",
+        "pronunciation": "SIT",
+        "uzbekTranslation": "O'RINDIQ",
+        "sourceImageFilename": "20.jpg",
+        "sourceImageNumber": 20
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "sunny",
+    "occurrences": [
+      {
+        "id": "vocab_2d8ac69593",
+        "englishWord": "SUNNY",
+        "pronunciation": "SANNI",
+        "uzbekTranslation": "QUYOSHLI",
+        "sourceImageFilename": "4.jpg",
+        "sourceImageNumber": 4
+      },
+      {
+        "id": "vocab_fc9ffdb905",
+        "englishWord": "SUNNY",
+        "pronunciation": "SANNI",
+        "uzbekTranslation": "QUYOSH",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "present",
+    "occurrences": [
+      {
+        "id": "vocab_cfba5ae03e",
+        "englishWord": "PRESENT",
+        "pronunciation": "PREZENT",
+        "uzbekTranslation": "HOZIRGI",
+        "sourceImageFilename": "4.jpg",
+        "sourceImageNumber": 4
+      },
+      {
+        "id": "vocab_4905221246",
+        "englishWord": "PRESENT",
+        "pronunciation": "PREZENT",
+        "uzbekTranslation": "SOVG’A",
+        "sourceImageFilename": "11.jpg",
+        "sourceImageNumber": 11
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "something",
+    "occurrences": [
+      {
+        "id": "vocab_a7f6700776",
+        "englishWord": "SOMETHING",
+        "pronunciation": "SAMS(SOQOV)ING",
+        "uzbekTranslation": "NIMADUR",
+        "sourceImageFilename": "4.jpg",
+        "sourceImageNumber": 4
+      },
+      {
+        "id": "vocab_494f442c33",
+        "englishWord": "SOMETHING",
+        "pronunciation": "SAMS(SOQOV)ING",
+        "uzbekTranslation": "NIMADUR",
+        "sourceImageFilename": "22.jpg",
+        "sourceImageNumber": 22
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "turn off",
+    "occurrences": [
+      {
+        "id": "vocab_f1b7d41b24",
+        "englishWord": "TURN OFF",
+        "pronunciation": "TO'RN OF",
+        "uzbekTranslation": "O'CHIRMOQ",
+        "sourceImageFilename": "4.jpg",
+        "sourceImageNumber": 4
+      },
+      {
+        "id": "vocab_b913fa0cfa",
+        "englishWord": "TURN OFF",
+        "pronunciation": "TO'RN OF",
+        "uzbekTranslation": "O'CHIRMOQ",
+        "sourceImageFilename": "15.jpg",
+        "sourceImageNumber": 15
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to come",
+    "occurrences": [
+      {
+        "id": "vocab_5e10781e7a",
+        "englishWord": "TO COME",
+        "pronunciation": "TO KAM",
+        "uzbekTranslation": "KELMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_efbc1c9a5e",
+        "englishWord": "TO COME",
+        "pronunciation": "TO KAM",
+        "uzbekTranslation": "KELMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to sit",
+    "occurrences": [
+      {
+        "id": "vocab_2fd639b92f",
+        "englishWord": "TO SIT",
+        "pronunciation": "TU SIT",
+        "uzbekTranslation": "O'TIRMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_a471eb4234",
+        "englishWord": "TO SIT",
+        "pronunciation": "TU SIT",
+        "uzbekTranslation": "O'TIRMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to swim",
+    "occurrences": [
+      {
+        "id": "vocab_26a1eac807",
+        "englishWord": "TO SWIM",
+        "pronunciation": "TU SWIM",
+        "uzbekTranslation": "SUZMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_bd9b8b1ce8",
+        "englishWord": "TO SWIM",
+        "pronunciation": "TU SWIM",
+        "uzbekTranslation": "SUZMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to lie",
+    "occurrences": [
+      {
+        "id": "vocab_a7369688ca",
+        "englishWord": "TO LIE",
+        "pronunciation": "TU LAY",
+        "uzbekTranslation": "CHO'ZILMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_59d3f01f84",
+        "englishWord": "TO LIE",
+        "pronunciation": "TU LAY",
+        "uzbekTranslation": "CHO'ZILMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to die",
+    "occurrences": [
+      {
+        "id": "vocab_65b4b7a338",
+        "englishWord": "TO DIE",
+        "pronunciation": "TU DAY",
+        "uzbekTranslation": "O'LMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_9a0ca3d747",
+        "englishWord": "TO DIE",
+        "pronunciation": "TU DAY",
+        "uzbekTranslation": "O'LMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "simple",
+    "occurrences": [
+      {
+        "id": "vocab_d81aac98f4",
+        "englishWord": "SIMPLE",
+        "pronunciation": "SIMPLE",
+        "uzbekTranslation": "ODDIY",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_db14d00277",
+        "englishWord": "SIMPLE",
+        "pronunciation": "SIMPLE",
+        "uzbekTranslation": "ODDIY",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "tomorrow",
+    "occurrences": [
+      {
+        "id": "vocab_a9f5675d58",
+        "englishWord": "TOMORROW",
+        "pronunciation": "TUMORROW",
+        "uzbekTranslation": "ERTAGA",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_cae7587573",
+        "englishWord": "TOMORROW",
+        "pronunciation": "TUMORROW",
+        "uzbekTranslation": "ERTAGA",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "for",
+    "occurrences": [
+      {
+        "id": "vocab_684847f72e",
+        "englishWord": "FOR",
+        "pronunciation": "FOR",
+        "uzbekTranslation": "ODDIY",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_4a717650de",
+        "englishWord": "FOR",
+        "pronunciation": "FOR",
+        "uzbekTranslation": "ODDIY",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      },
+      {
+        "id": "vocab_735c54414c",
+        "englishWord": "FOR",
+        "pronunciation": "FOR",
+        "uzbekTranslation": "DAN BERI",
+        "sourceImageFilename": "14.jpg",
+        "sourceImageNumber": 14
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to complete",
+    "occurrences": [
+      {
+        "id": "vocab_8287537556",
+        "englishWord": "TO COMPLETE",
+        "pronunciation": "TU KAMPLIT",
+        "uzbekTranslation": "TO'LDIRMOQ, TUGALLAMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_6e4fcdfe58",
+        "englishWord": "TO COMPLETE",
+        "pronunciation": "TU KAMPLIT",
+        "uzbekTranslation": "TO'LDIRMOQ, TUGALLAMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "verb",
+    "occurrences": [
+      {
+        "id": "vocab_99ba117950",
+        "englishWord": "VERB",
+        "pronunciation": "VO'RB",
+        "uzbekTranslation": "FE'L",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_822e68d0c1",
+        "englishWord": "VERB",
+        "pronunciation": "VO'RB",
+        "uzbekTranslation": "FE'L",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to build",
+    "occurrences": [
+      {
+        "id": "vocab_37e5d1a436",
+        "englishWord": "TO BUILD",
+        "pronunciation": "TU BILD",
+        "uzbekTranslation": "QURMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_973b327fc5",
+        "englishWord": "TO BUILD",
+        "pronunciation": "TU BILD",
+        "uzbekTranslation": "QURMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to have a meal",
+    "occurrences": [
+      {
+        "id": "vocab_85023f79b4",
+        "englishWord": "TO HAVE A MEAL",
+        "pronunciation": "TU HEV E MIL",
+        "uzbekTranslation": "OVQAT YEMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_c98549f2ee",
+        "englishWord": "TO HAVE A MEAL",
+        "pronunciation": "TU HEV E MIL",
+        "uzbekTranslation": "OVQAT YEMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to cook",
+    "occurrences": [
+      {
+        "id": "vocab_cc7b33b249",
+        "englishWord": "TO COOK",
+        "pronunciation": "TU KUK",
+        "uzbekTranslation": "PISHIRMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_cc0fb9c4dd",
+        "englishWord": "TO COOK",
+        "pronunciation": "TU KUK",
+        "uzbekTranslation": "PISHIRMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to stand",
+    "occurrences": [
+      {
+        "id": "vocab_9bc8258275",
+        "englishWord": "TO STAND",
+        "pronunciation": "TU STEND",
+        "uzbekTranslation": "TURMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_5fcee68ce8",
+        "englishWord": "TO STAND",
+        "pronunciation": "TU STEND",
+        "uzbekTranslation": "TURMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to play the piano",
+    "occurrences": [
+      {
+        "id": "vocab_0469453777",
+        "englishWord": "TO PLAY THE PIANO",
+        "pronunciation": "TU PLEY Z(SOQOV)E PIANO",
+        "uzbekTranslation": "PIANINA CHALMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_e7d158d487",
+        "englishWord": "TO PLAY THE PIANO",
+        "pronunciation": "TU PLEY Z(SOQOV)E PIANO",
+        "uzbekTranslation": "PIANINA CHALMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "city",
+    "occurrences": [
+      {
+        "id": "vocab_c27afa976d",
+        "englishWord": "CITY",
+        "pronunciation": "SITI",
+        "uzbekTranslation": "SHAXAR",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_d1c684d671",
+        "englishWord": "CITY",
+        "pronunciation": "SITI",
+        "uzbekTranslation": "SHAXAR",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "centre",
+    "occurrences": [
+      {
+        "id": "vocab_8157e91e87",
+        "englishWord": "CENTRE",
+        "pronunciation": "SENTR",
+        "uzbekTranslation": "MARKAZ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_9d966e012a",
+        "englishWord": "CENTRE",
+        "pronunciation": "SENTR",
+        "uzbekTranslation": "MARKAZ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      },
+      {
+        "id": "vocab_f7c58627e0",
+        "englishWord": "CENTRE",
+        "pronunciation": "SENTR",
+        "uzbekTranslation": "MARKAZ",
+        "sourceImageFilename": "17.jpg",
+        "sourceImageNumber": 17
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "somebody",
+    "occurrences": [
+      {
+        "id": "vocab_9603c1e7e4",
+        "englishWord": "SOMEBODY",
+        "pronunciation": "SAMBADI",
+        "uzbekTranslation": "KIMDUR",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_8bb36816d5",
+        "englishWord": "SOMEBODY",
+        "pronunciation": "SAMBADI",
+        "uzbekTranslation": "KIMDUR",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "river",
+    "occurrences": [
+      {
+        "id": "vocab_f324ab49fc",
+        "englishWord": "RIVER",
+        "pronunciation": "RIVO'R",
+        "uzbekTranslation": "DARYO",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_3bccb804c8",
+        "englishWord": "RIVER",
+        "pronunciation": "RIVO'R",
+        "uzbekTranslation": "DARYO",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "on",
+    "occurrences": [
+      {
+        "id": "vocab_2374937afe",
+        "englishWord": "ON",
+        "pronunciation": "ON",
+        "uzbekTranslation": "DA, USTIDA",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_5622b41df8",
+        "englishWord": "ON",
+        "pronunciation": "ON",
+        "uzbekTranslation": "DA, USTIDA",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "foot",
+    "occurrences": [
+      {
+        "id": "vocab_717f16b070",
+        "englishWord": "FOOT",
+        "pronunciation": "FUT",
+        "uzbekTranslation": "OYOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_5a3c0ffef5",
+        "englishWord": "FOOT",
+        "pronunciation": "FUT",
+        "uzbekTranslation": "OYOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to be sorry",
+    "occurrences": [
+      {
+        "id": "vocab_a7fad4e16a",
+        "englishWord": "TO BE SORRY",
+        "pronunciation": "TU BI SORRI",
+        "uzbekTranslation": "AFSUSLANMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_07ebf5d6bc",
+        "englishWord": "TO BE SORRY",
+        "pronunciation": "TU BI SORRI",
+        "uzbekTranslation": "AFSUSLANMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to hurry up",
+    "occurrences": [
+      {
+        "id": "vocab_5fa7bf306f",
+        "englishWord": "TO HURRY UP",
+        "pronunciation": "TU HARRI AP",
+        "uzbekTranslation": "SHOSHILMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_b9c81ee672",
+        "englishWord": "TO HURRY UP",
+        "pronunciation": "TU HARRI AP",
+        "uzbekTranslation": "SHOSHILMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "bus",
+    "occurrences": [
+      {
+        "id": "vocab_87f1b9fe98",
+        "englishWord": "BUS",
+        "pronunciation": "BAS",
+        "uzbekTranslation": "AVTOBUS",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_a02eb71b81",
+        "englishWord": "BUS",
+        "pronunciation": "BAS",
+        "uzbekTranslation": "AVTOBUS",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "kitchen",
+    "occurrences": [
+      {
+        "id": "vocab_279c8bd358",
+        "englishWord": "KITCHEN",
+        "pronunciation": "KICHEN",
+        "uzbekTranslation": "OSHXONA",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_f092da159c",
+        "englishWord": "KITCHEN",
+        "pronunciation": "KICHEN",
+        "uzbekTranslation": "OSHXONA",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "hello",
+    "occurrences": [
+      {
+        "id": "vocab_a920a5dfd8",
+        "englishWord": "HELLO",
+        "pronunciation": "HELLO",
+        "uzbekTranslation": "SALOM",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_917cdaaf16",
+        "englishWord": "HELLO",
+        "pronunciation": "HELLO",
+        "uzbekTranslation": "SALOM",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to speak to",
+    "occurrences": [
+      {
+        "id": "vocab_3add42f486",
+        "englishWord": "TO SPEAK TO",
+        "pronunciation": "TU SPIK TU",
+        "uzbekTranslation": "GAPIRMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_6c41b51024",
+        "englishWord": "TO SPEAK TO",
+        "pronunciation": "TU SPIK TU",
+        "uzbekTranslation": "GAPIRMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to have a shower",
+    "occurrences": [
+      {
+        "id": "vocab_4e2678214b",
+        "englishWord": "TO HAVE A SHOWER",
+        "pronunciation": "TU HEV E SHAWER",
+        "uzbekTranslation": "DUSH QABUL QILMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_6de5422d84",
+        "englishWord": "TO HAVE A SHOWER",
+        "pronunciation": "TU HEV E SHAWER",
+        "uzbekTranslation": "DUSH QABUL QILMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "true",
+    "occurrences": [
+      {
+        "id": "vocab_47d6de42ca",
+        "englishWord": "TRUE",
+        "pronunciation": "TRU",
+        "uzbekTranslation": "HAQIQIY",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_8f25caa1e6",
+        "englishWord": "TRUE",
+        "pronunciation": "TRU",
+        "uzbekTranslation": "HAQIQIY",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to wash",
+    "occurrences": [
+      {
+        "id": "vocab_7a9067b660",
+        "englishWord": "TO WASH",
+        "pronunciation": "TU WOSH",
+        "uzbekTranslation": "YUVMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_68f0d959f1",
+        "englishWord": "TO WASH",
+        "pronunciation": "TU WOSH",
+        "uzbekTranslation": "YUVMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "hair",
+    "occurrences": [
+      {
+        "id": "vocab_3436cd6451",
+        "englishWord": "HAIR",
+        "pronunciation": "HEYR",
+        "uzbekTranslation": "SOCH",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_a8a3b66454",
+        "englishWord": "HAIR",
+        "pronunciation": "HEYR",
+        "uzbekTranslation": "SOCH",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to snow",
+    "occurrences": [
+      {
+        "id": "vocab_4541faf30f",
+        "englishWord": "TO SNOW",
+        "pronunciation": "TU SNOW",
+        "uzbekTranslation": "QOR YOG'MOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_81d9e61500",
+        "englishWord": "TO SNOW",
+        "pronunciation": "TU SNOW",
+        "uzbekTranslation": "QOR YOG'MOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "chair",
+    "occurrences": [
+      {
+        "id": "vocab_dc9f239d8d",
+        "englishWord": "CHAIR",
+        "pronunciation": "CHEYR",
+        "uzbekTranslation": "STUL",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_7f6d6fbaac",
+        "englishWord": "CHAIR",
+        "pronunciation": "CHEYR",
+        "uzbekTranslation": "STUL",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to learn",
+    "occurrences": [
+      {
+        "id": "vocab_e35a947125",
+        "englishWord": "TO LEARN",
+        "pronunciation": "TU LO'RN",
+        "uzbekTranslation": "O'RGANMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_a202563205",
+        "englishWord": "TO LEARN",
+        "pronunciation": "TU LO'RN",
+        "uzbekTranslation": "O'RGANMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "newspaper",
+    "occurrences": [
+      {
+        "id": "vocab_00350fabee",
+        "englishWord": "NEWSPAPER",
+        "pronunciation": "NU:ZPEYPO'R",
+        "uzbekTranslation": "GAZETA",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_641aaf4a67",
+        "englishWord": "NEWSPAPER",
+        "pronunciation": "NU:ZPEYPO'R",
+        "uzbekTranslation": "GAZETA",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "difference",
+    "occurrences": [
+      {
+        "id": "vocab_fa9fd255af",
+        "englishWord": "DIFFERENCE",
+        "pronunciation": "DIFFERENS",
+        "uzbekTranslation": "FARQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_80979c8d47",
+        "englishWord": "DIFFERENCE",
+        "pronunciation": "DIFFERENS",
+        "uzbekTranslation": "FARQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "between",
+    "occurrences": [
+      {
+        "id": "vocab_032cdd9845",
+        "englishWord": "BETWEEN",
+        "pronunciation": "BITWIN",
+        "uzbekTranslation": "O'RTASIDA",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_d23d938b83",
+        "englishWord": "BETWEEN",
+        "pronunciation": "BITWIN",
+        "uzbekTranslation": "O'RTASIDA",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "picture",
+    "occurrences": [
+      {
+        "id": "vocab_ecfa15fb25",
+        "englishWord": "PICTURE",
+        "pronunciation": "PIKCHO'R",
+        "uzbekTranslation": "RASM",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_407b2aa8c0",
+        "englishWord": "PICTURE",
+        "pronunciation": "PIKCHO'R",
+        "uzbekTranslation": "RASM",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to ride a bike",
+    "occurrences": [
+      {
+        "id": "vocab_4ebbbefdf9",
+        "englishWord": "TO RIDE A BIKE",
+        "pronunciation": "TU RAYD E BAYK",
+        "uzbekTranslation": "VELOSIPED HAYDAMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_7d6cb10d0d",
+        "englishWord": "TO RIDE A BIKE",
+        "pronunciation": "TU RAYD E BAYK",
+        "uzbekTranslation": "VELOSIPED HAYDAMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to drive a car",
+    "occurrences": [
+      {
+        "id": "vocab_716c1200f9",
+        "englishWord": "TO DRIVE A CAR",
+        "pronunciation": "TU DRAYV E KAR",
+        "uzbekTranslation": "MASHINA HAYDMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_9345ee6097",
+        "englishWord": "TO DRIVE A CAR",
+        "pronunciation": "TU DRAYV E KAR",
+        "uzbekTranslation": "MASHINA HAYDMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to feel",
+    "occurrences": [
+      {
+        "id": "vocab_51c1218f07",
+        "englishWord": "TO FEEL",
+        "pronunciation": "TU FIL",
+        "uzbekTranslation": "HIS ETMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_c6b9c40663",
+        "englishWord": "TO FEEL",
+        "pronunciation": "TU FIL",
+        "uzbekTranslation": "HIS ETMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      },
+      {
+        "id": "vocab_ed53f80a40",
+        "englishWord": "TO FEEL",
+        "pronunciation": "TU FIL",
+        "uzbekTranslation": "HIS ETMOQ",
+        "sourceImageFilename": "19.jpg",
+        "sourceImageNumber": 19
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "okay",
+    "occurrences": [
+      {
+        "id": "vocab_e7c03e8b7a",
+        "englishWord": "OKAY",
+        "pronunciation": "OKEY",
+        "uzbekTranslation": "YAXSHI",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_cef4eb1cdf",
+        "englishWord": "OKAY",
+        "pronunciation": "OKEY",
+        "uzbekTranslation": "YAXSHI",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "fine",
+    "occurrences": [
+      {
+        "id": "vocab_f890a4114b",
+        "englishWord": "FINE",
+        "pronunciation": "FAYN",
+        "uzbekTranslation": "ZO'R",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_b4f8f06cbb",
+        "englishWord": "FINE",
+        "pronunciation": "FAYN",
+        "uzbekTranslation": "ZO'R",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      },
+      {
+        "id": "vocab_f3bf9551c2",
+        "englishWord": "FINE",
+        "pronunciation": "FAYN",
+        "uzbekTranslation": "ZO‘R",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to take",
+    "occurrences": [
+      {
+        "id": "vocab_26a9ea5786",
+        "englishWord": "TO TAKE",
+        "pronunciation": "TU TEYK",
+        "uzbekTranslation": "OLMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_4686203b9d",
+        "englishWord": "TO TAKE",
+        "pronunciation": "TU TEYK",
+        "uzbekTranslation": "OLMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      },
+      {
+        "id": "vocab_a143865525",
+        "englishWord": "TO TAKE",
+        "pronunciation": "TU TEYK",
+        "uzbekTranslation": "OLMOQ",
+        "sourceImageFilename": "11.jpg",
+        "sourceImageNumber": 11
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "umbrella",
+    "occurrences": [
+      {
+        "id": "vocab_fd2e9b0339",
+        "englishWord": "UMBRELLA",
+        "pronunciation": "AMBRELLA",
+        "uzbekTranslation": "SOYABON",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_715b2603b0",
+        "englishWord": "UMBRELLA",
+        "pronunciation": "AMBRELLA",
+        "uzbekTranslation": "SOYABON",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "coat",
+    "occurrences": [
+      {
+        "id": "vocab_1f0f8cf0c3",
+        "englishWord": "COAT",
+        "pronunciation": "KOT",
+        "uzbekTranslation": "PALTO",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_b0b33830f4",
+        "englishWord": "COAT",
+        "pronunciation": "KOT",
+        "uzbekTranslation": "PALTO",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "order",
+    "occurrences": [
+      {
+        "id": "vocab_d69b587961",
+        "englishWord": "ORDER",
+        "pronunciation": "ORDER",
+        "uzbekTranslation": "BUYRUQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_345e54fa94",
+        "englishWord": "ORDER",
+        "pronunciation": "ORDER",
+        "uzbekTranslation": "BUYRUQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "subject",
+    "occurrences": [
+      {
+        "id": "vocab_e194854606",
+        "englishWord": "SUBJECT",
+        "pronunciation": "SABJEKT",
+        "uzbekTranslation": "EGA",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_46df0ea07f",
+        "englishWord": "SUBJECT",
+        "pronunciation": "SABJEKT",
+        "uzbekTranslation": "EGA",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to stay",
+    "occurrences": [
+      {
+        "id": "vocab_354de31595",
+        "englishWord": "TO STAY",
+        "pronunciation": "TU STEY",
+        "uzbekTranslation": "QOLMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_d52c5b48b0",
+        "englishWord": "TO STAY",
+        "pronunciation": "TU STEY",
+        "uzbekTranslation": "QOLMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to choose",
+    "occurrences": [
+      {
+        "id": "vocab_c2d57e3280",
+        "englishWord": "TO CHOOSE",
+        "pronunciation": "TU CHU:Z",
+        "uzbekTranslation": "TANLAMOQ",
+        "sourceImageFilename": "5.jpg",
+        "sourceImageNumber": 5
+      },
+      {
+        "id": "vocab_8ed6351148",
+        "englishWord": "TO CHOOSE",
+        "pronunciation": "TU CHU:Z",
+        "uzbekTranslation": "TANLAMOQ",
+        "sourceImageFilename": "6.jpg",
+        "sourceImageNumber": 6
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to laugh",
+    "occurrences": [
+      {
+        "id": "vocab_afefc884e6",
+        "englishWord": "TO LAUGH",
+        "pronunciation": "TU LAF",
+        "uzbekTranslation": "KULMOQ",
+        "sourceImageFilename": "7.jpg",
+        "sourceImageNumber": 7
+      },
+      {
+        "id": "vocab_cc94578d04",
+        "englishWord": "TO LAUGH",
+        "pronunciation": "TU LAF",
+        "uzbekTranslation": "KULMOQ",
+        "sourceImageFilename": "22.jpg",
+        "sourceImageNumber": 22
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to repair",
+    "occurrences": [
+      {
+        "id": "vocab_0741e7927d",
+        "englishWord": "TO REPAIR",
+        "pronunciation": "TU RIPEYR",
+        "uzbekTranslation": "TUZATMOQ",
+        "sourceImageFilename": "7.jpg",
+        "sourceImageNumber": 7
+      },
+      {
+        "id": "vocab_f83b95e199",
+        "englishWord": "TO REPAIR",
+        "pronunciation": "TU RIPEYR",
+        "uzbekTranslation": "TUZATMOQ",
+        "sourceImageFilename": "19.jpg",
+        "sourceImageNumber": 19
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "petrol",
+    "occurrences": [
+      {
+        "id": "vocab_ed1b226f78",
+        "englishWord": "PETROL",
+        "pronunciation": "PETRL",
+        "uzbekTranslation": "BENZIN",
+        "sourceImageFilename": "8.jpg",
+        "sourceImageNumber": 8
+      },
+      {
+        "id": "vocab_4a097a1543",
+        "englishWord": "PETROL",
+        "pronunciation": "PETRL",
+        "uzbekTranslation": "BENZIN",
+        "sourceImageFilename": "23.jpg",
+        "sourceImageNumber": 23
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "horror",
+    "occurrences": [
+      {
+        "id": "vocab_8cf7c3a771",
+        "englishWord": "HORROR",
+        "pronunciation": "HORROR",
+        "uzbekTranslation": "QO'RQINCHLI",
+        "sourceImageFilename": "8.jpg",
+        "sourceImageNumber": 8
+      },
+      {
+        "id": "vocab_9d38195caa",
+        "englishWord": "HORROR",
+        "pronunciation": "HORROR",
+        "uzbekTranslation": "QO'RQINCHLI",
+        "sourceImageFilename": "21.jpg",
+        "sourceImageNumber": 21
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "near",
+    "occurrences": [
+      {
+        "id": "vocab_5ce6b01ef4",
+        "englishWord": "NEAR",
+        "pronunciation": "NIYR",
+        "uzbekTranslation": "YAQIN",
+        "sourceImageFilename": "8.jpg",
+        "sourceImageNumber": 8
+      },
+      {
+        "id": "vocab_4d7f3cc051",
+        "englishWord": "NEAR",
+        "pronunciation": "NIYR",
+        "uzbekTranslation": "YAQIN",
+        "sourceImageFilename": "17.jpg",
+        "sourceImageNumber": 17
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "musical",
+    "occurrences": [
+      {
+        "id": "vocab_41675adafa",
+        "englishWord": "MUSICAL",
+        "pronunciation": "MYUZIKL",
+        "uzbekTranslation": "MUSIQIY",
+        "sourceImageFilename": "9.jpg",
+        "sourceImageNumber": 9
+      },
+      {
+        "id": "vocab_5211874881",
+        "englishWord": "MUSICAL",
+        "pronunciation": "MYUZIKL",
+        "uzbekTranslation": "MUSIQIY",
+        "sourceImageFilename": "24.jpg",
+        "sourceImageNumber": 24
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "meeting",
+    "occurrences": [
+      {
+        "id": "vocab_ebd57d8bf7",
+        "englishWord": "MEETING",
+        "pronunciation": "MITING",
+        "uzbekTranslation": "UCHRASHUV",
+        "sourceImageFilename": "12.jpg",
+        "sourceImageNumber": 12
+      },
+      {
+        "id": "vocab_dcf6457f62",
+        "englishWord": "MEETING",
+        "pronunciation": "MITING",
+        "uzbekTranslation": "UCHRASHUV",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_2a6a0acb2b",
+        "englishWord": "MEETING",
+        "pronunciation": "MITING",
+        "uzbekTranslation": "UCHRASHUV",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "ladder",
+    "occurrences": [
+      {
+        "id": "vocab_266ee0d707",
+        "englishWord": "LADDER",
+        "pronunciation": "LEDDER",
+        "uzbekTranslation": "NARVON",
+        "sourceImageFilename": "13.jpg",
+        "sourceImageNumber": 13
+      },
+      {
+        "id": "vocab_9062d37c0d",
+        "englishWord": "LADDER",
+        "pronunciation": "LEDDER",
+        "uzbekTranslation": "NARVON",
+        "sourceImageFilename": "24.jpg",
+        "sourceImageNumber": 24
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "turn on",
+    "occurrences": [
+      {
+        "id": "vocab_ce7ee0e34f",
+        "englishWord": "TURN ON",
+        "pronunciation": "TO'RN ON",
+        "uzbekTranslation": "YOQMOQ",
+        "sourceImageFilename": "15.jpg",
+        "sourceImageNumber": 15
+      },
+      {
+        "id": "vocab_804443bd2d",
+        "englishWord": "TURN ON",
+        "pronunciation": "TO'RN ON",
+        "uzbekTranslation": "YOQMOQ",
+        "sourceImageFilename": "22.jpg",
+        "sourceImageNumber": 22
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "road",
+    "occurrences": [
+      {
+        "id": "vocab_9fa89fc4ef",
+        "englishWord": "ROAD",
+        "pronunciation": "ROD",
+        "uzbekTranslation": "YO‘L",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_4ffe123d61",
+        "englishWord": "ROAD",
+        "pronunciation": "ROD",
+        "uzbekTranslation": "YO'L",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to forecast",
+    "occurrences": [
+      {
+        "id": "vocab_608d51701b",
+        "englishWord": "TO FORECAST",
+        "pronunciation": "TU FORKAST",
+        "uzbekTranslation": "OLDINDAN AYTMOQ",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_6ab8351007",
+        "englishWord": "TO FORECAST",
+        "pronunciation": "TU FORKAST",
+        "uzbekTranslation": "OLDINDAN AYTMOQ",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "armchair",
+    "occurrences": [
+      {
+        "id": "vocab_bfe9faf831",
+        "englishWord": "ARMCHAIR",
+        "pronunciation": "ARMCHEYR",
+        "uzbekTranslation": "KRESLO",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_09446cd298",
+        "englishWord": "ARMCHAIR",
+        "pronunciation": "ARMCHEYR",
+        "uzbekTranslation": "KRESLO",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "sofa",
+    "occurrences": [
+      {
+        "id": "vocab_8f90f61d22",
+        "englishWord": "SOFA",
+        "pronunciation": "SOFA",
+        "uzbekTranslation": "DIVAN",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_005ede31c5",
+        "englishWord": "SOFA",
+        "pronunciation": "SOFA",
+        "uzbekTranslation": "DIVAN",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "carpet",
+    "occurrences": [
+      {
+        "id": "vocab_9f808ff1e2",
+        "englishWord": "CARPET",
+        "pronunciation": "KARPET",
+        "uzbekTranslation": "GILAM",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_08d4d2075b",
+        "englishWord": "CARPET",
+        "pronunciation": "KARPET",
+        "uzbekTranslation": "GILAM",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "wall",
+    "occurrences": [
+      {
+        "id": "vocab_857f18a030",
+        "englishWord": "WALL",
+        "pronunciation": "WOL",
+        "uzbekTranslation": "DEVOR",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_0ec962592e",
+        "englishWord": "WALL",
+        "pronunciation": "WOL",
+        "uzbekTranslation": "DEVOR",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "shelf",
+    "occurrences": [
+      {
+        "id": "vocab_be68da14be",
+        "englishWord": "SHELF",
+        "pronunciation": "SHELF",
+        "uzbekTranslation": "TOKCHA",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_f142d5b75b",
+        "englishWord": "SHELF",
+        "pronunciation": "SHELF",
+        "uzbekTranslation": "TOKCHA",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "corner",
+    "occurrences": [
+      {
+        "id": "vocab_60ddd834a7",
+        "englishWord": "CORNER",
+        "pronunciation": "KORNER",
+        "uzbekTranslation": "BURCHAK",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_96a4865b26",
+        "englishWord": "CORNER",
+        "pronunciation": "KORNER",
+        "uzbekTranslation": "BURCHAK",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "football",
+    "occurrences": [
+      {
+        "id": "vocab_5638e4e76e",
+        "englishWord": "FOOTBALL",
+        "pronunciation": "FUTBOL",
+        "uzbekTranslation": "FUTBOL",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_3cbebedf1b",
+        "englishWord": "FOOTBALL",
+        "pronunciation": "FUTBOL",
+        "uzbekTranslation": "FUTBOL",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "enough",
+    "occurrences": [
+      {
+        "id": "vocab_4e8caeda35",
+        "englishWord": "ENOUGH",
+        "pronunciation": "INAF",
+        "uzbekTranslation": "YETARLI",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_7b69669907",
+        "englishWord": "ENOUGH",
+        "pronunciation": "INAF",
+        "uzbekTranslation": "YETARLI",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "wallet",
+    "occurrences": [
+      {
+        "id": "vocab_2f02ef4756",
+        "englishWord": "WALLET",
+        "pronunciation": "WOLLET",
+        "uzbekTranslation": "HAMYON",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_f99c2e3929",
+        "englishWord": "WALLET",
+        "pronunciation": "WOLLET",
+        "uzbekTranslation": "HAMYON",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "traffic",
+    "occurrences": [
+      {
+        "id": "vocab_a729d80fb1",
+        "englishWord": "TRAFFIC",
+        "pronunciation": "TREFFIK",
+        "uzbekTranslation": "QATNOV",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_022ededa6d",
+        "englishWord": "TRAFFIC",
+        "pronunciation": "TREFFIK",
+        "uzbekTranslation": "QATNOV",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "battery",
+    "occurrences": [
+      {
+        "id": "vocab_426a00e04a",
+        "englishWord": "BATTERY",
+        "pronunciation": "BETTERI",
+        "uzbekTranslation": "BATAREYA",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_81385677ab",
+        "englishWord": "BATTERY",
+        "pronunciation": "BETTERI",
+        "uzbekTranslation": "BATAREYA",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to call",
+    "occurrences": [
+      {
+        "id": "vocab_43e1771bf4",
+        "englishWord": "TO CALL",
+        "pronunciation": "TU KOL",
+        "uzbekTranslation": "CHAQIRMOQ",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_ed14f49301",
+        "englishWord": "TO CALL",
+        "pronunciation": "TU KOL",
+        "uzbekTranslation": "CHAQIRMOQ",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "ambulance",
+    "occurrences": [
+      {
+        "id": "vocab_b963721a80",
+        "englishWord": "AMBULANCE",
+        "pronunciation": "AMBULANS",
+        "uzbekTranslation": "TEZ YORDAM",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_fcf605a62a",
+        "englishWord": "AMBULANCE",
+        "pronunciation": "AMBULANS",
+        "uzbekTranslation": "TEZ YORDAM",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "outside",
+    "occurrences": [
+      {
+        "id": "vocab_f40ae26b6f",
+        "englishWord": "OUTSIDE",
+        "pronunciation": "AUTSAYD",
+        "uzbekTranslation": "TASHQARI",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_0470547243",
+        "englishWord": "OUTSIDE",
+        "pronunciation": "AUTSAYD",
+        "uzbekTranslation": "TASHQARI",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "robbery",
+    "occurrences": [
+      {
+        "id": "vocab_291c240979",
+        "englishWord": "ROBBERY",
+        "pronunciation": "ROBBERI",
+        "uzbekTranslation": "O‘G‘RILIK",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_b3cf1b5c60",
+        "englishWord": "ROBBERY",
+        "pronunciation": "ROBBERI",
+        "uzbekTranslation": "O'G'RILIK",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "queue",
+    "occurrences": [
+      {
+        "id": "vocab_d7b1ff7594",
+        "englishWord": "QUEUE",
+        "pronunciation": "KYU",
+        "uzbekTranslation": "NAVBAT",
+        "sourceImageFilename": "18.jpg",
+        "sourceImageNumber": 18
+      },
+      {
+        "id": "vocab_026ab45c88",
+        "englishWord": "QUEUE",
+        "pronunciation": "KYU",
+        "uzbekTranslation": "NAVBAT",
+        "sourceImageFilename": "25.jpg",
+        "sourceImageNumber": 25
+      }
+    ]
+  },
+  {
+    "normalizedEnglishWord": "to mind",
+    "occurrences": [
+      {
+        "id": "vocab_7ee3c535f4",
+        "englishWord": "TO MIND",
+        "pronunciation": "TU MAYND",
+        "uzbekTranslation": "ETIROZ BILDIRMOQ",
+        "sourceImageFilename": "22.jpg",
+        "sourceImageNumber": 22
+      },
+      {
+        "id": "vocab_a622ba864e",
+        "englishWord": "TO MIND",
+        "pronunciation": "TU MAYND",
+        "uzbekTranslation": "ETIROZ BILDIRMOQ",
+        "sourceImageFilename": "22.jpg",
+        "sourceImageNumber": 22
+      }
+    ]
+  }
+]

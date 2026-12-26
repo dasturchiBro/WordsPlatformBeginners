@@ -1,0 +1,27 @@
+{
+  "sourceImageNumber": 25,
+  "sourceImageFilename": "25.jpg",
+  "extractedAt": "2026-12-26T16:35:00.000Z",
+  "entries": [
+    { "englishWord": "ROAD", "pronunciation": "ROD", "uzbekTranslation": "YO'L", "confidence": "high" },
+    { "englishWord": "TO FORECAST", "pronunciation": "TU FORKAST", "uzbekTranslation": "OLDINDAN AYTMOQ", "confidence": "high" },
+    { "englishWord": "ARMCHAIR", "pronunciation": "ARMCHEYR", "uzbekTranslation": "KRESLO", "confidence": "high" },
+    { "englishWord": "SOFA", "pronunciation": "SOFA", "uzbekTranslation": "DIVAN", "confidence": "high" },
+    { "englishWord": "CARPET", "pronunciation": "KARPET", "uzbekTranslation": "GILAM", "confidence": "high" },
+    { "englishWord": "WALL", "pronunciation": "WOL", "uzbekTranslation": "DEVOR", "confidence": "high" },
+    { "englishWord": "SHELF", "pronunciation": "SHELF", "uzbekTranslation": "TOKCHA", "confidence": "high" },
+    { "englishWord": "CORNER", "pronunciation": "KORNER", "uzbekTranslation": "BURCHAK", "confidence": "high" },
+    { "englishWord": "FOOTBALL", "pronunciation": "FUTBOL", "uzbekTranslation": "FUTBOL", "confidence": "high" },
+    { "englishWord": "ENOUGH", "pronunciation": "INAF", "uzbekTranslation": "YETARLI", "confidence": "high" },
+    { "englishWord": "WALLET", "pronunciation": "WOLLET", "uzbekTranslation": "HAMYON", "confidence": "high" },
+    { "englishWord": "MEETING", "pronunciation": "MITING", "uzbekTranslation": "UCHRASHUV", "confidence": "high" },
+    { "englishWord": "TRAFFIC", "pronunciation": "TREFFIK", "uzbekTranslation": "QATNOV", "confidence": "high" },
+    { "englishWord": "BATTERY", "pronunciation": "BETTERI", "uzbekTranslation": "BATAREYA", "confidence": "high" },
+    { "englishWord": "TO CALL", "pronunciation": "TU KOL", "uzbekTranslation": "CHAQIRMOQ", "confidence": "high" },
+    { "englishWord": "AMBULANCE", "pronunciation": "AMBULANS", "uzbekTranslation": "TEZ YORDAM", "confidence": "high" },
+    { "englishWord": "OUTSIDE", "pronunciation": "AUTSAYD", "uzbekTranslation": "TASHQARI", "confidence": "high" },
+    { "englishWord": "POLICEMAN", "pronunciation": "POLISMEN", "uzbekTranslation": "POLITSIYACHI", "confidence": "high" },
+    { "englishWord": "ROBBERY", "pronunciation": "ROBBERI", "uzbekTranslation": "O'G'RILIK", "confidence": "high" },
+    { "englishWord": "QUEUE", "pronunciation": "KYU", "uzbekTranslation": "NAVBAT", "confidence": "high" }
+  ]
+}

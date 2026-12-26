@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sky-mist: #eef5fc;
+  --color-sakura-blush: #fdf2f6;
+  --color-pearl: #ffffff;
+  --color-ink: #0f1b2e;
+  --color-ink-soft: #4c5d78;
+  --color-ink-muted: #6e809b;
+  --color-azure: #0ea5e9;
+  --color-sakura: #e26d93;
+  --color-jade: #10b981;
+  --color-violet-soft: #7c6cf0;
+  --color-rose-err: #e14d6a;
+
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    min-height: 100%;
+    background-color: #f3f8fd;
+    color: #0f1b2e;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #0ea5e9;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Serene daylight sky + Japanese cherry-blossom atmospheric canvas */
+.blossom-canvas {
+  background:
+    radial-gradient(ellipse 80% 55% at 18% 8%, rgba(255, 214, 228, 0.55), transparent 62%),
+    radial-gradient(ellipse 75% 60% at 86% 12%, rgba(186, 227, 255, 0.72), transparent 64%),
+    radial-gradient(ellipse 65% 50% at 52% 96%, rgba(214, 238, 252, 0.65), transparent 68%),
+    linear-gradient(180deg, #dceeff 0%, #f1f7fd 44%, #fcf7fa 76%, #eef6f4 100%);
+  background-attachment: fixed;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 12px 36px -14px rgba(24, 58, 102, 0.11),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.glass-soft {
+  background: rgba(255, 255, 255, 0.56);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow: 0 6px 20px -10px rgba(24, 58, 102, 0.08);
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.64);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 26px -12px rgba(20, 52, 94, 0.14);
+}
+
+.pill-action {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f8fc 100%);
+  color: #0f1b2e;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow:
+    0 6px 18px -6px rgba(15, 27, 46, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.pill-action:hover {
+  background: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px -8px rgba(15, 27, 46, 0.18);
+}
+
+.smooth-ease {
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease;
+}
+
+/* Soft floating sakura petals (subtle, compositor-only) */
+@keyframes petalDrift {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.55;
+  }
+  88% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(8vw, 106vh, 0) rotate(220deg);
+    opacity: 0;
+  }
+}
+
+.sakura-petal {
+  position: fixed;
+  top: 0;
+  width: 11px;
+  height: 7px;
+  border-radius: 65% 35% 65% 35%;
+  background: linear-gradient(135deg, rgba(255, 224, 236, 0.95), rgba(244, 174, 200, 0.68));
+  pointer-events: none;
+  z-index: 0;
+  animation: petalDrift linear infinite;
+}
+
+/* Clean scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(94, 122, 158, 0.28);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(94, 122, 158, 0.44);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sakura-petal {
+    display: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

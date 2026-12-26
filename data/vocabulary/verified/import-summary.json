@@ -1,0 +1,227 @@
+{
+  "generatedAt": "2026-12-26T16:35:50.027Z",
+  "imagesProcessed": 26,
+  "totalEntriesExtracted": 928,
+  "uniqueEnglishWords": 831,
+  "duplicateWordGroups": 90,
+  "totalDuplicateOccurrences": 187,
+  "entriesWithMissingFields": 0,
+  "entriesRequiringManualVerification": 1,
+  "verifiedReadyToImport": 927,
+  "duplicateImageGroups": [
+    [
+      "5.jpg",
+      "6.jpg"
+    ]
+  ],
+  "perImageStats": [
+    {
+      "sourceImageNumber": 1,
+      "sourceImageFilename": "1.jpg",
+      "extractedCount": 49,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 2,
+      "sourceImageFilename": "2.jpg",
+      "extractedCount": 50,
+      "needsReviewCount": 1,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 3,
+      "sourceImageFilename": "3.jpg",
+      "extractedCount": 50,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 4,
+      "sourceImageFilename": "4.jpg",
+      "extractedCount": 50,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 5,
+      "sourceImageFilename": "5.jpg",
+      "extractedCount": 50,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 6,
+      "sourceImageFilename": "6.jpg",
+      "extractedCount": 50,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 7,
+      "sourceImageFilename": "7.jpg",
+      "extractedCount": 50,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 8,
+      "sourceImageFilename": "8.jpg",
+      "extractedCount": 50,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 9,
+      "sourceImageFilename": "9.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 10,
+      "sourceImageFilename": "10.jpg",
+      "extractedCount": 29,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 11,
+      "sourceImageFilename": "11.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 12,
+      "sourceImageFilename": "12.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 13,
+      "sourceImageFilename": "13.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 14,
+      "sourceImageFilename": "14.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 15,
+      "sourceImageFilename": "15.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 16,
+      "sourceImageFilename": "16.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 17,
+      "sourceImageFilename": "17.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 18,
+      "sourceImageFilename": "18.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 19,
+      "sourceImageFilename": "19.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 20,
+      "sourceImageFilename": "20.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 21,
+      "sourceImageFilename": "21.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 22,
+      "sourceImageFilename": "22.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 23,
+      "sourceImageFilename": "23.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 24,
+      "sourceImageFilename": "24.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 25,
+      "sourceImageFilename": "25.jpg",
+      "extractedCount": 20,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    },
+    {
+      "sourceImageNumber": 26,
+      "sourceImageFilename": "26.jpg",
+      "extractedCount": 30,
+      "needsReviewCount": 0,
+      "missingFieldCount": 0,
+      "status": "ok"
+    }
+  ]
+}

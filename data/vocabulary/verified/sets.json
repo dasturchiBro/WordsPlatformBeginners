@@ -1,0 +1,262 @@
+[
+  {
+    "id": "set_01",
+    "title": "Vocabulary Set 1",
+    "titleUz": "1-to'plam",
+    "sourceImageFilename": "1.jpg",
+    "sourceImageNumber": 1,
+    "wordCount": 49,
+    "difficulty": "beginner",
+    "createdAt": "2026-12-26T16:29:35.657Z"
+  },
+  {
+    "id": "set_02",
+    "title": "Vocabulary Set 2",
+    "titleUz": "2-to'plam",
+    "sourceImageFilename": "2.jpg",
+    "sourceImageNumber": 2,
+    "wordCount": 50,
+    "difficulty": "beginner",
+    "createdAt": "2026-12-26T16:29:11.296Z"
+  },
+  {
+    "id": "set_03",
+    "title": "Vocabulary Set 3",
+    "titleUz": "3-to'plam",
+    "sourceImageFilename": "3.jpg",
+    "sourceImageNumber": 3,
+    "wordCount": 50,
+    "difficulty": "beginner",
+    "createdAt": "2026-12-26T16:29:26.577Z"
+  },
+  {
+    "id": "set_04",
+    "title": "Vocabulary Set 4",
+    "titleUz": "4-to'plam",
+    "sourceImageFilename": "4.jpg",
+    "sourceImageNumber": 4,
+    "wordCount": 50,
+    "difficulty": "beginner",
+    "createdAt": "2026-12-26T16:30:12.639Z"
+  },
+  {
+    "id": "set_05",
+    "title": "Vocabulary Set 5",
+    "titleUz": "5-to'plam",
+    "sourceImageFilename": "5.jpg",
+    "sourceImageNumber": 5,
+    "wordCount": 50,
+    "difficulty": "beginner",
+    "createdAt": "2026-12-26T16:29:19.166Z"
+  },
+  {
+    "id": "set_06",
+    "title": "Vocabulary Set 6",
+    "titleUz": "6-to'plam",
+    "sourceImageFilename": "6.jpg",
+    "sourceImageNumber": 6,
+    "wordCount": 50,
+    "difficulty": "beginner",
+    "createdAt": "2026-12-26T16:29:41.563Z"
+  },
+  {
+    "id": "set_07",
+    "title": "Vocabulary Set 7",
+    "titleUz": "7-to'plam",
+    "sourceImageFilename": "7.jpg",
+    "sourceImageNumber": 7,
+    "wordCount": 50,
+    "difficulty": "beginner",
+    "createdAt": "2026-12-26T16:29:39.677Z"
+  },
+  {
+    "id": "set_08",
+    "title": "Vocabulary Set 8",
+    "titleUz": "8-to'plam",
+    "sourceImageFilename": "8.jpg",
+    "sourceImageNumber": 8,
+    "wordCount": 50,
+    "difficulty": "beginner",
+    "createdAt": "2026-12-26T16:29:48.725Z"
+  },
+  {
+    "id": "set_09",
+    "title": "Vocabulary Set 9",
+    "titleUz": "9-to'plam",
+    "sourceImageFilename": "9.jpg",
+    "sourceImageNumber": 9,
+    "wordCount": 30,
+    "difficulty": "elementary",
+    "createdAt": "2026-12-26T16:29:44.618Z"
+  },
+  {
+    "id": "set_10",
+    "title": "Vocabulary Set 10",
+    "titleUz": "10-to'plam",
+    "sourceImageFilename": "10.jpg",
+    "sourceImageNumber": 10,
+    "wordCount": 29,
+    "difficulty": "elementary",
+    "createdAt": "2026-12-26T16:29:48.407Z"
+  },
+  {
+    "id": "set_11",
+    "title": "Vocabulary Set 11",
+    "titleUz": "11-to'plam",
+    "sourceImageFilename": "11.jpg",
+    "sourceImageNumber": 11,
+    "wordCount": 30,
+    "difficulty": "elementary",
+    "createdAt": "2026-12-26T16:30:39.813Z"
+  },
+  {
+    "id": "set_12",
+    "title": "Vocabulary Set 12",
+    "titleUz": "12-to'plam",
+    "sourceImageFilename": "12.jpg",
+    "sourceImageNumber": 12,
+    "wordCount": 30,
+    "difficulty": "elementary",
+    "createdAt": "2026-12-26T16:30:02.559Z"
+  },
+  {
+    "id": "set_13",
+    "title": "Vocabulary Set 13",
+    "titleUz": "13-to'plam",
+    "sourceImageFilename": "13.jpg",
+    "sourceImageNumber": 13,
+    "wordCount": 30,
+    "difficulty": "elementary",
+    "createdAt": "2026-12-26T16:30:36.014Z"
+  },
+  {
+    "id": "set_14",
+    "title": "Vocabulary Set 14",
+    "titleUz": "14-to'plam",
+    "sourceImageFilename": "14.jpg",
+    "sourceImageNumber": 14,
+    "wordCount": 30,
+    "difficulty": "elementary",
+    "createdAt": "2026-12-26T16:30:33.957Z"
+  },
+  {
+    "id": "set_15",
+    "title": "Vocabulary Set 15",
+    "titleUz": "15-to'plam",
+    "sourceImageFilename": "15.jpg",
+    "sourceImageNumber": 15,
+    "wordCount": 30,
+    "difficulty": "elementary",
+    "createdAt": "2026-12-26T16:30:35.507Z"
+  },
+  {
+    "id": "set_16",
+    "title": "Vocabulary Set 16",
+    "titleUz": "16-to'plam",
+    "sourceImageFilename": "16.jpg",
+    "sourceImageNumber": 16,
+    "wordCount": 30,
+    "difficulty": "elementary",
+    "createdAt": "2026-12-26T16:30:41.059Z"
+  },
+  {
+    "id": "set_17",
+    "title": "Vocabulary Set 17",
+    "titleUz": "17-to'plam",
+    "sourceImageFilename": "17.jpg",
+    "sourceImageNumber": 17,
+    "wordCount": 30,
+    "difficulty": "elementary",
+    "createdAt": "2026-12-26T16:35:00.000Z"
+  },
+  {
+    "id": "set_18",
+    "title": "Vocabulary Set 18",
+    "titleUz": "18-to'plam",
+    "sourceImageFilename": "18.jpg",
+    "sourceImageNumber": 18,
+    "wordCount": 30,
+    "difficulty": "intermediate",
+    "createdAt": "2026-12-26T16:30:49.439Z"
+  },
+  {
+    "id": "set_19",
+    "title": "Vocabulary Set 19",
+    "titleUz": "19-to'plam",
+    "sourceImageFilename": "19.jpg",
+    "sourceImageNumber": 19,
+    "wordCount": 30,
+    "difficulty": "intermediate",
+    "createdAt": "2026-12-26T16:35:00.000Z"
+  },
+  {
+    "id": "set_20",
+    "title": "Vocabulary Set 20",
+    "titleUz": "20-to'plam",
+    "sourceImageFilename": "20.jpg",
+    "sourceImageNumber": 20,
+    "wordCount": 30,
+    "difficulty": "intermediate",
+    "createdAt": "2026-12-26T16:30:47.013Z"
+  },
+  {
+    "id": "set_21",
+    "title": "Vocabulary Set 21",
+    "titleUz": "21-to'plam",
+    "sourceImageFilename": "21.jpg",
+    "sourceImageNumber": 21,
+    "wordCount": 30,
+    "difficulty": "intermediate",
+    "createdAt": "2026-12-26T16:35:00.000Z"
+  },
+  {
+    "id": "set_22",
+    "title": "Vocabulary Set 22",
+    "titleUz": "22-to'plam",
+    "sourceImageFilename": "22.jpg",
+    "sourceImageNumber": 22,
+    "wordCount": 30,
+    "difficulty": "intermediate",
+    "createdAt": "2026-12-26T16:35:00.000Z"
+  },
+  {
+    "id": "set_23",
+    "title": "Vocabulary Set 23",
+    "titleUz": "23-to'plam",
+    "sourceImageFilename": "23.jpg",
+    "sourceImageNumber": 23,
+    "wordCount": 30,
+    "difficulty": "intermediate",
+    "createdAt": "2026-12-26T16:35:00.000Z"
+  },
+  {
+    "id": "set_24",
+    "title": "Vocabulary Set 24",
+    "titleUz": "24-to'plam",
+    "sourceImageFilename": "24.jpg",
+    "sourceImageNumber": 24,
+    "wordCount": 30,
+    "difficulty": "intermediate",
+    "createdAt": "2026-12-26T16:35:00.000Z"
+  },
+  {
+    "id": "set_25",
+    "title": "Vocabulary Set 25",
+    "titleUz": "25-to'plam",
+    "sourceImageFilename": "25.jpg",
+    "sourceImageNumber": 25,
+    "wordCount": 20,
+    "difficulty": "intermediate",
+    "createdAt": "2026-12-26T16:35:00.000Z"
+  },
+  {
+    "id": "set_26",
+    "title": "Vocabulary Set 26",
+    "titleUz": "26-to'plam",
+    "sourceImageFilename": "26.jpg",
+    "sourceImageNumber": 26,
+    "wordCount": 30,
+    "difficulty": "intermediate",
+    "createdAt": "2026-12-26T16:35:00.000Z"
+  }
+]

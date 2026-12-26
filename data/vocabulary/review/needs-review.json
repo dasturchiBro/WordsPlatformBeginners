@@ -1,0 +1,21 @@
+[
+  {
+    "id": "vocab_46c038875f",
+    "setId": "set_02",
+    "englishWord": "CASE",
+    "pronunciation": "KEYS",
+    "uzbekTranslation": "HOLAR, QUTI",
+    "difficulty": "beginner",
+    "verificationStatus": "needs_review",
+    "source": {
+      "sourceImageFilename": "2.jpg",
+      "sourceImageNumber": 2,
+      "entryIndexInImage": 16,
+      "extractedAt": "2026-12-26T16:29:11.296Z",
+      "ocrConfidence": "medium",
+      "uncertainFields": [
+        "uzbekTranslation"
+      ]
+    }
+  }
+]
