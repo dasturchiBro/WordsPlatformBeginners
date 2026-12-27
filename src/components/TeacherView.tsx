@@ -10,7 +10,7 @@ interface TeacherViewProps {
   onRefreshState: () => Promise<void>;
 }
 
-type TabId = 'overview' | 'content' | 'import' | 'assignments';
+type TabId = 'overview' | 'content' | 'import' | 'assignments' | 'account';
 
 export function TeacherView({ language, sets, onRefreshState }: TeacherViewProps) {
   const uz = language === 'uz';
@@ -35,6 +35,13 @@ export function TeacherView({ language, sets, onRefreshState }: TeacherViewProps
   const [chalPeriod, setChalPeriod] = useState<'daily' | 'weekly'>('daily');
   const [chalTarget, setChalTarget] = useState(20);
   const [chalXp, setChalXp] = useState(60);
+
+  // Admin credential change form (optional)
+  const [currentPassword, setCurrentPassword] = useState('');
+  const [newAdminUsername, setNewAdminUsername] = useState('');
+  const [newAdminPassword, setNewAdminPassword] = useState('');
+  const [newAdminName, setNewAdminName] = useState('');
+  const [accountSaving, setAccountSaving] = useState(false);
 
   const loadAnalytics = async () => {
     try {
@@ -144,6 +151,46 @@ export function TeacherView({ language, sets, onRefreshState }: TeacherViewProps
     flashNotice(uz ? 'Sinov yaratildi.' : 'Challenge created.');
   };
 
+  const handleUpdateAdminAccount = async (e: FormEvent) => {
+    e.preventDefault();
+    setError(null);
+    if (!currentPassword) {
+      setError(uz ? 'Joriy parolni kiriting.' : 'Enter your current password.');
+      return;
+    }
+    if (!newAdminUsername.trim() && !newAdminPassword && !newAdminName.trim()) {
+      setError(
+        uz
+          ? 'Yangi login, ism yoki paroldan kamida bittasini kiriting.'
+          : 'Enter a new username, name, or password.'
+      );
+      return;
+    }
+    setAccountSaving(true);
+    try {
+      await api.teacher.updateAccount({
+        currentPassword,
+        newUsername: newAdminUsername.trim() || undefined,
+        newPassword: newAdminPassword || undefined,
+        newName: newAdminName.trim() || undefined,
+      });
+      setCurrentPassword('');
+      setNewAdminUsername('');
+      setNewAdminPassword('');
+      setNewAdminName('');
+      await onRefreshState();
+      flashNotice(
+        uz
+          ? 'Admin ma’lumotlari SQLite bazasida saqlandi.'
+          : 'Admin credentials saved to SQLite database.'
+      );
+    } catch (err) {
+      setError(err instanceof Error ? err.message : uz ? 'Saqlab bo‘lmadi.' : 'Failed to update.');
+    } finally {
+      setAccountSaving(false);
+    }
+  };
+
   const maxActivity = Math.max(1, ...(data?.activityByDay.map((d) => d.count) ?? [1]));
 
   const inputCls =
@@ -154,7 +201,7 @@ export function TeacherView({ language, sets, onRefreshState }: TeacherViewProps
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
           <p className="text-xs font-bold uppercase tracking-wider text-[#059669]">
-            {uz ? 'Ustoz Amina boshqaruv paneli' : 'Teacher Dashboard · Amina'}
+            {uz ? 'Admin boshqaruv paneli' : 'Admin Dashboard'}
           </p>
           <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-[#0F1B2E] sm:text-4xl">
             {uz ? (
@@ -217,6 +264,7 @@ export function TeacherView({ language, sets, onRefreshState }: TeacherViewProps
             { id: 'content', labelUz: 'Lug‘at boshqaruvi', labelEn: 'Vocabulary' },
             { id: 'import', labelUz: '26 rasm hisoboti', labelEn: 'Import Report' },
             { id: 'assignments', labelUz: 'Vazifa va sinovlar', labelEn: 'Assignments' },
+            { id: 'account', labelUz: 'Admin login/parol', labelEn: 'Admin Account' },
           ] as const
         ).map((t) => (
           <button
@@ -581,7 +629,7 @@ export function TeacherView({ language, sets, onRefreshState }: TeacherViewProps
             )}
           </div>
         </div>
-      ) : (
+      ) : tab === 'assignments' ? (
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
           <form onSubmit={handleCreateAssignment} className="glass-panel space-y-3 rounded-3xl p-6">
             <h2 className="text-base font-bold text-[#0F1B2E]">
@@ -708,6 +756,88 @@ export function TeacherView({ language, sets, onRefreshState }: TeacherViewProps
             </button>
           </form>
         </div>
+      ) : (
+        <form
+          onSubmit={handleUpdateAdminAccount}
+          className="glass-panel max-w-xl space-y-4 rounded-3xl p-6 sm:p-8"
+        >
+          <div>
+            <h2 className="text-lg font-bold text-[#0F1B2E]">
+              {uz ? 'Admin login va parolini o‘zgartirish' : 'Update admin login & password'}
+            </h2>
+            <p className="mt-1 text-xs leading-relaxed text-[#6E809B]">
+              {uz
+                ? 'Ixtiyoriy. O‘zgarishlar mahalliy SQLite bazasida doimiy saqlanadi va server qayta ishga tushganda o‘chib ketmaydi.'
+                : 'Optional. Changes persist permanently in the local SQLite database across server restarts.'}
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-[#4C5D78]">
+                {uz ? 'Joriy parol *' : 'Current password *'}
+              </label>
+              <input
+                type="password"
+                required
+                value={currentPassword}
+                onChange={(e) => setCurrentPassword(e.target.value)}
+                placeholder={uz ? 'Joriy parolni kiriting' : 'Enter current password'}
+                className={inputCls}
+              />
+            </div>
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-[#4C5D78]">
+                {uz ? 'Yangi login (ixtiyoriy)' : 'New login (optional)'}
+              </label>
+              <input
+                type="text"
+                value={newAdminUsername}
+                onChange={(e) => setNewAdminUsername(e.target.value)}
+                placeholder={uz ? 'Masalan: admin2' : 'e.g., admin2'}
+                className={inputCls}
+              />
+            </div>
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-[#4C5D78]">
+                {uz ? 'Yangi parol (ixtiyoriy)' : 'New password (optional)'}
+              </label>
+              <input
+                type="password"
+                value={newAdminPassword}
+                onChange={(e) => setNewAdminPassword(e.target.value)}
+                placeholder={uz ? 'Yangi parol kiriting' : 'Enter new password'}
+                className={inputCls}
+              />
+            </div>
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-[#4C5D78]">
+                {uz ? 'Ko‘rinadigan ism (ixtiyoriy)' : 'Display name (optional)'}
+              </label>
+              <input
+                type="text"
+                value={newAdminName}
+                onChange={(e) => setNewAdminName(e.target.value)}
+                placeholder={uz ? 'Masalan: Admin' : 'e.g., Admin'}
+                className={inputCls}
+              />
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            disabled={accountSaving}
+            className="smooth-ease rounded-full bg-[#0F1B2E] px-6 py-3 text-sm font-semibold text-white hover:bg-[#1E2E4A] disabled:opacity-60"
+          >
+            {accountSaving
+              ? uz
+                ? 'Saqlanmoqda...'
+                : 'Saving...'
+              : uz
+                ? 'O‘zgarishlarni saqlash'
+                : 'Save changes'}
+          </button>
+        </form>
       )}
     </div>
   );

@@ -263,7 +263,7 @@ export function DashboardView({
                   <div>
                     <p className="text-sm font-bold text-[#0F1B2E]">{asg.title}</p>
                     <p className="mt-0.5 text-xs text-[#6E809B]">
-                      {asg.descriptionUz || (uz ? 'Ustoz Amina vazifasi' : 'Assigned by Amina')}
+                      {asg.descriptionUz || (uz ? 'Admin vazifasi' : 'Assigned by Admin')}
                     </p>
                   </div>
                   <ArrowRight className="h-4 w-4 shrink-0 text-[#0284C7]" />

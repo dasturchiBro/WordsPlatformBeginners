@@ -302,6 +302,16 @@ export const api = {
         method: 'PATCH',
         body: JSON.stringify(payload),
       }),
+    updateAccount: (payload: {
+      currentPassword: string;
+      newUsername?: string;
+      newPassword?: string;
+      newName?: string;
+    }) =>
+      request<{ user: ApiUser }>('/api/teacher/account', {
+        method: 'PATCH',
+        body: JSON.stringify(payload),
+      }),
     downloadCsvUrl: '/api/teacher/export/csv',
   },
 };

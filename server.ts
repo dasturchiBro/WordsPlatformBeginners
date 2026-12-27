@@ -1,123 +1,30 @@
-import 'dotenv/config';
 import express, { type Request, type Response, type NextFunction } from 'express';
-import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { createServer as createViteServer } from 'vite';
-import {
-  INITIAL_VOCABULARY_ENTRIES,
-  INITIAL_VOCABULARY_SETS,
-  IMPORT_SUMMARY,
-} from './src/data/vocabulary.ts';
+import { IMPORT_SUMMARY } from './src/data/vocabulary.ts';
 import { createInitialProgress, computeNextProgress, getLevelFromXp } from './src/lib/srs.ts';
 import { ACHIEVEMENTS } from './src/data/achievements.ts';
+import {
+  hashPassword,
+  initDatabase,
+  repo,
+  SQLITE_PATH,
+  verifyPassword,
+  type AssignmentRecord,
+  type ChallengeRecord,
+  type GrammarProgressRecord,
+  type StoredUser,
+} from './server/db.ts';
 import type {
   GameMode,
   GrammarTenseId,
-  LanguageCode,
-  StudentWordProgress,
-  UserRole,
   VocabularyEntry,
   VocabularySet,
 } from './src/types/vocabverse.ts';
 
-interface StoredUser {
-  id: string;
-  name: string;
-  username: string;
-  role: UserRole;
-  avatarId: string;
-  preferredLanguage: LanguageCode;
-  passwordHash: string; // salt:hash (scrypt)
-  xp: number;
-  currentStreak: number;
-  longestStreak: number;
-  lastActiveDate: string | null; // YYYY-MM-DD
-  dailyGoalWords: number;
-  dailyWordsCount: number;
-  dailyWordsDate: string | null;
-  achievements: string[];
-  createdAt: string;
-}
-
-interface SessionRecord {
-  token: string;
-  userId: string;
-  createdAt: string;
-}
-
-interface ActivityRecord {
-  id: string;
-  userId: string;
-  type: 'game' | 'grammar' | 'review' | 'achievement';
-  labelUz: string;
-  labelEn: string;
-  xpEarned: number;
-  accuracy?: number;
-  createdAt: string;
-}
-
-interface GrammarProgressRecord {
-  tenseId: GrammarTenseId;
-  completed: boolean;
-  bestAccuracy: number;
-  attempts: number;
-  lastPracticedAt: string;
-}
-
-interface AssignmentRecord {
-  id: string;
-  title: string;
-  type: 'vocab_set' | 'grammar_tense' | 'daily_challenge';
-  targetId: string;
-  descriptionUz: string;
-  createdAt: string;
-}
-
-interface ChallengeRecord {
-  id: string;
-  title: string;
-  descriptionUz: string;
-  targetType: 'words' | 'accuracy' | 'game';
-  targetValue: number;
-  xpReward: number;
-  period: 'daily' | 'weekly';
-  createdAt: string;
-}
-
-interface DatabaseSchema {
-  users: StoredUser[];
-  sessions: SessionRecord[];
-  sets: VocabularySet[];
-  words: VocabularyEntry[];
-  progress: Record<string, Record<string, StudentWordProgress>>; // userId -> wordId -> progress
-  grammarProgress: Record<string, Record<string, GrammarProgressRecord>>; // userId -> tenseId -> rec
-  activities: ActivityRecord[];
-  assignments: AssignmentRecord[];
-  challenges: ChallengeRecord[];
-  settings: {
-    leaderboardEnabled: boolean;
-  };
-}
-
-const DB_DIR = path.join(process.cwd(), 'data', 'db');
-const DB_PATH = path.join(DB_DIR, 'store.json');
 const SESSION_COOKIE = 'vv_session';
-
-function hashPassword(password: string): string {
-  const salt = crypto.randomBytes(16).toString('hex');
-  const derived = crypto.scryptSync(password, salt, 64).toString('hex');
-  return `${salt}:${derived}`;
-}
-
-function verifyPassword(password: string, stored: string): boolean {
-  const [salt, expectedHex] = stored.split(':');
-  if (!salt || !expectedHex) return false;
-  const actual = crypto.scryptSync(password, salt, 64);
-  const expected = Buffer.from(expectedHex, 'hex');
-  if (actual.length !== expected.length) return false;
-  return crypto.timingSafeEqual(actual, expected);
-}
+const SERVER_PORT = 3000;
 
 function todayKey(d: Date = new Date()): string {
   return d.toISOString().slice(0, 10);
@@ -129,87 +36,9 @@ function yesterdayKey(): string {
   return todayKey(d);
 }
 
-function createInitialDb(): DatabaseSchema {
-  const teacherPassword = process.env.TEACHER_INITIAL_PASSWORD || 'amina2026';
-  const teacher: StoredUser = {
-    id: 'user_teacher_amina',
-    name: 'Amina',
-    username: 'amina',
-    role: 'teacher',
-    avatarId: 'owl',
-    preferredLanguage: 'uz',
-    passwordHash: hashPassword(teacherPassword),
-    xp: 0,
-    currentStreak: 0,
-    longestStreak: 0,
-    lastActiveDate: null,
-    dailyGoalWords: 20,
-    dailyWordsCount: 0,
-    dailyWordsDate: null,
-    achievements: [],
-    createdAt: new Date().toISOString(),
-  };
-
-  return {
-    users: [teacher],
-    sessions: [],
-    sets: structuredClone(INITIAL_VOCABULARY_SETS),
-    words: structuredClone(INITIAL_VOCABULARY_ENTRIES),
-    progress: {},
-    grammarProgress: {},
-    activities: [],
-    assignments: [],
-    challenges: [
-      {
-        id: 'chal_daily_default',
-        title: 'Kunlik 15 so‘z maqsadi',
-        descriptionUz: 'Bugun kamida 15 ta lug‘at so‘zini takrorlang va seriyangizni saqlang.',
-        targetType: 'words',
-        targetValue: 15,
-        xpReward: 40,
-        period: 'daily',
-        createdAt: new Date().toISOString(),
-      },
-    ],
-    settings: {
-      leaderboardEnabled: true,
-    },
-  };
-}
-
-let db: DatabaseSchema = loadDb();
-
-function loadDb(): DatabaseSchema {
-  fs.mkdirSync(DB_DIR, { recursive: true });
-  if (!fs.existsSync(DB_PATH)) {
-    const fresh = createInitialDb();
-    saveDbSync(fresh);
-    return fresh;
-  }
-  try {
-    const parsed = JSON.parse(fs.readFileSync(DB_PATH, 'utf-8')) as DatabaseSchema;
-    if (!parsed.users || !parsed.sets || !parsed.words) {
-      throw new Error('Invalid DB shape');
-    }
-    return parsed;
-  } catch {
-    const fresh = createInitialDb();
-    saveDbSync(fresh);
-    return fresh;
-  }
-}
-
-function saveDbSync(data: DatabaseSchema = db): void {
-  fs.mkdirSync(DB_DIR, { recursive: true });
-  const tmpPath = `${DB_PATH}.tmp`;
-  fs.writeFileSync(tmpPath, JSON.stringify(data, null, 2), 'utf-8');
-  fs.renameSync(tmpPath, DB_PATH);
-}
-
 function sanitizeUser(user: StoredUser) {
   const levelInfo = getLevelFromXp(user.xp);
-  const userProg = db.progress[user.id] ?? {};
-  const progValues = Object.values(userProg);
+  const progValues = Object.values(repo.getWordProgressMap(user.id));
   const wordsLearned = progValues.filter((p) => p.attemptCount > 0).length;
   const wordsMastered = progValues.filter((p) => p.status === 'mastered').length;
   const today = todayKey();
@@ -269,7 +98,7 @@ function unlockAchievement(user: StoredUser, achId: string): string | null {
   if (!def) return null;
   user.achievements.push(achId);
   user.xp += def.xpBonus;
-  db.activities.unshift({
+  repo.addActivity({
     id: `act_${crypto.randomBytes(6).toString('hex')}`,
     userId: user.id,
     type: 'achievement',
@@ -283,7 +112,9 @@ function unlockAchievement(user: StoredUser, achId: string): string | null {
 
 function checkAutomaticAchievements(user: StoredUser): string[] {
   const unlocked: string[] = [];
-  const uniqueReviewed = Object.values(db.progress[user.id] ?? {}).filter((p) => p.attemptCount > 0).length;
+  const uniqueReviewed = Object.values(repo.getWordProgressMap(user.id)).filter(
+    (p) => p.attemptCount > 0
+  ).length;
   if (uniqueReviewed >= 10) {
     const u = unlockAchievement(user, 'first_10');
     if (u) unlocked.push(u);
@@ -296,7 +127,9 @@ function checkAutomaticAchievements(user: StoredUser): string[] {
     const u = unlockAchievement(user, 'streak_7');
     if (u) unlocked.push(u);
   }
-  const completedGrammar = Object.values(db.grammarProgress[user.id] ?? {}).filter((g) => g.completed).length;
+  const completedGrammar = Object.values(repo.getGrammarProgressMap(user.id)).filter(
+    (g) => g.completed
+  ).length;
   if (completedGrammar >= 4) {
     const u = unlockAchievement(user, 'grammar_master');
     if (u) unlocked.push(u);
@@ -330,9 +163,7 @@ function extractToken(req: Request): string | null {
 function getAuthenticatedUser(req: Request): StoredUser | null {
   const token = extractToken(req);
   if (!token) return null;
-  const session = db.sessions.find((s) => s.token === token);
-  if (!session) return null;
-  return db.users.find((u) => u.id === session.userId) ?? null;
+  return repo.getUserBySession(token);
 }
 
 function requireAuth(req: Request, res: Response, next: NextFunction): void {
@@ -352,7 +183,7 @@ function requireTeacher(req: Request, res: Response, next: NextFunction): void {
     return;
   }
   if (user.role !== 'teacher') {
-    res.status(403).json({ error: 'Forbidden: teacher access required' });
+    res.status(403).json({ error: 'Forbidden: admin access required' });
     return;
   }
   (req as Request & { user: StoredUser }).user = user;
@@ -366,9 +197,9 @@ function csvCell(value: unknown): string {
 }
 
 function buildLeaderboard() {
-  if (!db.settings.leaderboardEnabled) return [];
-  return db.users
-    .filter((u) => u.role === 'student')
+  if (!repo.getLeaderboardEnabled()) return [];
+  return repo
+    .getStudents()
     .map((u) => ({
       username: u.username,
       avatarId: u.avatarId,
@@ -381,6 +212,9 @@ function buildLeaderboard() {
 }
 
 async function startServer(): Promise<void> {
+  // Initialize local SQLite database without erasing or resetting existing records
+  initDatabase();
+
   const app = express();
   app.use(express.json({ limit: '2mb' }));
 
@@ -406,7 +240,7 @@ async function startServer(): Promise<void> {
       res.status(400).json({ error: 'Parol kiriting.' });
       return;
     }
-    if (db.users.some((u) => u.username === username)) {
+    if (repo.getUserByUsername(username)) {
       res.status(409).json({ error: 'Bu foydalanuvchi nomi band.' });
       return;
     }
@@ -429,11 +263,10 @@ async function startServer(): Promise<void> {
       achievements: [],
       createdAt: new Date().toISOString(),
     };
-    db.users.push(user);
+    repo.createUser(user);
 
     const token = crypto.randomBytes(32).toString('hex');
-    db.sessions.push({ token, userId: user.id, createdAt: new Date().toISOString() });
-    saveDbSync();
+    repo.createSession(token, user.id);
 
     res.setHeader(
       'Set-Cookie',
@@ -445,7 +278,7 @@ async function startServer(): Promise<void> {
   app.post('/api/auth/login', (req, res) => {
     const username = String(req.body?.username ?? '').trim().toLowerCase();
     const password = String(req.body?.password ?? '');
-    const user = db.users.find((u) => u.username === username);
+    const user = repo.getUserByUsername(username);
 
     if (!user || !verifyPassword(password, user.passwordHash)) {
       res.status(401).json({ error: 'Foydalanuvchi nomi yoki parol noto‘g‘ri.' });
@@ -453,8 +286,7 @@ async function startServer(): Promise<void> {
     }
 
     const token = crypto.randomBytes(32).toString('hex');
-    db.sessions.push({ token, userId: user.id, createdAt: new Date().toISOString() });
-    saveDbSync();
+    repo.createSession(token, user.id);
 
     res.setHeader(
       'Set-Cookie',
@@ -466,8 +298,7 @@ async function startServer(): Promise<void> {
   app.post('/api/auth/logout', (req, res) => {
     const token = extractToken(req);
     if (token) {
-      db.sessions = db.sessions.filter((s) => s.token !== token);
-      saveDbSync();
+      repo.deleteSession(token);
     }
     res.setHeader('Set-Cookie', `${SESSION_COOKIE}=; Path=/; HttpOnly; SameSite=Lax; Max-Age=0`);
     res.json({ ok: true });
@@ -485,32 +316,25 @@ async function startServer(): Promise<void> {
   // Main hydrated state
   app.get('/api/state', requireAuth, (req, res) => {
     const user = (req as Request & { user: StoredUser }).user;
-    const recentActivities = db.activities
-      .filter((a) => a.userId === user.id)
-      .slice(0, 15);
 
     res.json({
       user: sanitizeUser(user),
-      sets: db.sets,
-      words: db.words,
-      wordProgress: db.progress[user.id] ?? {},
-      grammarProgress: db.grammarProgress[user.id] ?? {},
-      recentActivities,
-      assignments: db.assignments,
-      challenges: db.challenges,
-      leaderboardEnabled: db.settings.leaderboardEnabled,
+      sets: repo.getSets(),
+      words: repo.getWords(),
+      wordProgress: repo.getWordProgressMap(user.id),
+      grammarProgress: repo.getGrammarProgressMap(user.id),
+      recentActivities: repo.getRecentActivities(user.id, 15),
+      assignments: repo.getAssignments(),
+      challenges: repo.getChallenges(),
+      leaderboardEnabled: repo.getLeaderboardEnabled(),
       leaderboard: buildLeaderboard(),
       importSummary: IMPORT_SUMMARY,
     });
   });
 
-  // Public vocabulary summary endpoint (used on welcome screen safely, no private info)
+  // Public vocabulary summary endpoint (no private info)
   app.get('/api/public/summary', (_req, res) => {
-    res.json({
-      totalSets: db.sets.length,
-      totalEntries: db.words.length,
-      uniqueWords: IMPORT_SUMMARY.uniqueEnglishWords,
-    });
+    res.json(repo.getSummaryCounts());
   });
 
   // Word review / spaced repetition
@@ -520,21 +344,20 @@ async function startServer(): Promise<void> {
     const isCorrect = Boolean(req.body?.isCorrect);
     const responseTimeMs = Number(req.body?.responseTimeMs ?? 3000);
 
-    if (!db.words.some((w) => w.id === wordId)) {
+    if (!repo.getWordById(wordId)) {
       res.status(404).json({ error: 'Word not found' });
       return;
     }
 
-    if (!db.progress[user.id]) db.progress[user.id] = {};
-    const existing = db.progress[user.id][wordId] ?? createInitialProgress(user.id, wordId);
+    const existing = repo.getWordProgress(user.id, wordId) ?? createInitialProgress(user.id, wordId);
     const updated = computeNextProgress(existing, isCorrect, responseTimeMs);
-    db.progress[user.id][wordId] = updated;
+    repo.upsertWordProgress(updated);
 
     const xpEarned = isCorrect ? 8 : 2;
     user.xp += xpEarned;
     updateUserStreakAndDaily(user, 1);
     const unlocked = checkAutomaticAchievements(user);
-    saveDbSync();
+    repo.saveUser(user);
 
     res.json({
       progress: updated,
@@ -547,15 +370,13 @@ async function startServer(): Promise<void> {
   app.post('/api/progress/favorite', requireAuth, (req, res) => {
     const user = (req as Request & { user: StoredUser }).user;
     const wordId = String(req.body?.wordId ?? '');
-    if (!db.words.some((w) => w.id === wordId)) {
+    if (!repo.getWordById(wordId)) {
       res.status(404).json({ error: 'Word not found' });
       return;
     }
-    if (!db.progress[user.id]) db.progress[user.id] = {};
-    const existing = db.progress[user.id][wordId] ?? createInitialProgress(user.id, wordId);
+    const existing = repo.getWordProgress(user.id, wordId) ?? createInitialProgress(user.id, wordId);
     existing.isFavorite = !existing.isFavorite;
-    db.progress[user.id][wordId] = existing;
-    saveDbSync();
+    repo.upsertWordProgress(existing);
     res.json({ progress: existing });
   });
 
@@ -583,7 +404,7 @@ async function startServer(): Promise<void> {
     user.xp += xpEarned;
     updateUserStreakAndDaily(user, Math.min(totalQuestions, 10));
 
-    db.activities.unshift({
+    repo.addActivity({
       id: `act_${crypto.randomBytes(6).toString('hex')}`,
       userId: user.id,
       type: 'game',
@@ -608,13 +429,13 @@ async function startServer(): Promise<void> {
       if (u) unlocked.push(u);
     }
 
-    saveDbSync();
+    repo.saveUser(user);
     res.json({
       xpEarned,
       accuracy,
       unlockedAchievements: unlocked,
       user: sanitizeUser(user),
-      recentActivities: db.activities.filter((a) => a.userId === user.id).slice(0, 15),
+      recentActivities: repo.getRecentActivities(user.id, 15),
     });
   });
 
@@ -623,8 +444,8 @@ async function startServer(): Promise<void> {
     const tenseId = String(req.body?.tenseId ?? '') as GrammarTenseId;
     const accuracy = Math.max(0, Math.min(100, Number(req.body?.accuracy ?? 0)));
 
-    if (!db.grammarProgress[user.id]) db.grammarProgress[user.id] = {};
-    const prev = db.grammarProgress[user.id][tenseId];
+    const prevMap = repo.getGrammarProgressMap(user.id);
+    const prev = prevMap[tenseId];
     const completed = accuracy >= 60 || Boolean(prev?.completed);
     const updated: GrammarProgressRecord = {
       tenseId,
@@ -633,13 +454,13 @@ async function startServer(): Promise<void> {
       attempts: (prev?.attempts ?? 0) + 1,
       lastPracticedAt: new Date().toISOString(),
     };
-    db.grammarProgress[user.id][tenseId] = updated;
+    repo.upsertGrammarProgress(user.id, updated);
 
     const xpEarned = Math.round(25 * (0.4 + 0.6 * (accuracy / 100)));
     user.xp += xpEarned;
     updateUserStreakAndDaily(user, 2);
 
-    db.activities.unshift({
+    repo.addActivity({
       id: `act_${crypto.randomBytes(6).toString('hex')}`,
       userId: user.id,
       type: 'grammar',
@@ -651,7 +472,7 @@ async function startServer(): Promise<void> {
     });
 
     const unlocked = checkAutomaticAchievements(user);
-    saveDbSync();
+    repo.saveUser(user);
 
     res.json({
       grammarProgress: updated,
@@ -672,36 +493,90 @@ async function startServer(): Promise<void> {
     if (typeof req.body?.avatarId === 'string' && req.body.avatarId.trim()) {
       user.avatarId = req.body.avatarId.trim().slice(0, 24);
     }
-    saveDbSync();
+    repo.saveUser(user);
     res.json({ user: sanitizeUser(user) });
   });
 
   app.get('/api/leaderboard', requireAuth, (_req, res) => {
     res.json({
-      enabled: db.settings.leaderboardEnabled,
+      enabled: repo.getLeaderboardEnabled(),
       leaderboard: buildLeaderboard(),
     });
   });
 
-  // Teacher RBAC routes
+  // Admin account credentials update (optional — admin can change login and/or password anytime)
+  app.patch('/api/teacher/account', requireTeacher, (req, res) => {
+    const user = (req as Request & { user: StoredUser }).user;
+    const currentPassword = String(req.body?.currentPassword ?? '');
+    const newUsernameRaw =
+      typeof req.body?.newUsername === 'string' ? req.body.newUsername.trim().toLowerCase().replace(/\s+/g, '') : '';
+    const newPassword = typeof req.body?.newPassword === 'string' ? req.body.newPassword : '';
+    const newName = typeof req.body?.newName === 'string' ? req.body.newName.trim() : '';
+
+    if (!currentPassword || !verifyPassword(currentPassword, user.passwordHash)) {
+      res.status(401).json({ error: 'Joriy parol noto‘g‘ri.' });
+      return;
+    }
+
+    if (!newUsernameRaw && !newPassword && !newName) {
+      res.status(400).json({ error: 'O‘zgartirish uchun yangi login yoki parol kiriting.' });
+      return;
+    }
+
+    if (newUsernameRaw) {
+      if (newUsernameRaw.length < 2 || newUsernameRaw.length > 30) {
+        res.status(400).json({ error: 'Login kamida 2 ta belgidan iborat bo‘lishi kerak.' });
+        return;
+      }
+      const existing = repo.getUserByUsername(newUsernameRaw);
+      if (existing && existing.id !== user.id) {
+        res.status(409).json({ error: 'Bu login allaqachon band.' });
+        return;
+      }
+      user.username = newUsernameRaw;
+    }
+
+    if (newPassword) {
+      user.passwordHash = hashPassword(newPassword);
+    }
+
+    if (newName) {
+      user.name = newName.slice(0, 60);
+    }
+
+    repo.saveUser(user);
+    res.json({ user: sanitizeUser(user) });
+  });
+
+  // Admin / Teacher RBAC routes
   app.get('/api/teacher/analytics', requireTeacher, (_req, res) => {
-    const students = db.users.filter((u) => u.role === 'student');
+    const students = repo.getStudents();
+    const sets = repo.getSets();
+    const words = repo.getWords();
+    const wordById = new Map(words.map((w) => [w.id, w]));
+
     const now = Date.now();
     const threeDaysMs = 3 * 24 * 60 * 60 * 1000;
 
     let totalCorrect = 0;
     let totalAttempts = 0;
 
-    const wordStats = new Map<string, { word: VocabularyEntry; correct: number; incorrect: number; attempts: number }>();
+    const wordStats = new Map<
+      string,
+      { word: VocabularyEntry; correct: number; incorrect: number; attempts: number }
+    >();
     const setStats = new Map<string, { set: VocabularySet; correct: number; attempts: number }>();
-    const grammarTopicStats = new Map<string, { tenseId: string; totalAcc: number; count: number }>();
+    const grammarTopicStats = new Map<
+      string,
+      { tenseId: string; totalAcc: number; count: number }
+    >();
 
-    for (const s of db.sets) {
+    for (const s of sets) {
       setStats.set(s.id, { set: s, correct: 0, attempts: 0 });
     }
 
     const studentSummaries = students.map((student) => {
-      const progMap = db.progress[student.id] ?? {};
+      const progMap = repo.getWordProgressMap(student.id);
       let sCorrect = 0;
       let sAttempts = 0;
       let sMastered = 0;
@@ -710,7 +585,7 @@ async function startServer(): Promise<void> {
         sAttempts += p.attemptCount;
         if (p.status === 'mastered') sMastered += 1;
 
-        const w = db.words.find((item) => item.id === p.wordId);
+        const w = wordById.get(p.wordId);
         if (w) {
           const ws = wordStats.get(w.id) ?? { word: w, correct: 0, incorrect: 0, attempts: 0 };
           ws.correct += p.correctCount;
@@ -729,7 +604,7 @@ async function startServer(): Promise<void> {
       totalCorrect += sCorrect;
       totalAttempts += sAttempts;
 
-      const gMap = db.grammarProgress[student.id] ?? {};
+      const gMap = repo.getGrammarProgressMap(student.id);
       for (const g of Object.values(gMap)) {
         const gt = grammarTopicStats.get(g.tenseId) ?? { tenseId: g.tenseId, totalAcc: 0, count: 0 };
         gt.totalAcc += g.bestAccuracy;
@@ -791,14 +666,12 @@ async function startServer(): Promise<void> {
       }))
       .sort((a, b) => a.averageAccuracy - b.averageAccuracy);
 
-    // Build last-7-days activity series from real activities
     const activityByDay: Array<{ date: string; count: number }> = [];
     for (let i = 6; i >= 0; i--) {
       const d = new Date();
       d.setUTCDate(d.getUTCDate() - i);
       const key = todayKey(d);
-      const count = db.activities.filter((a) => a.createdAt.startsWith(key)).length;
-      activityByDay.push({ date: key, count });
+      activityByDay.push({ date: key, count: repo.countActivitiesForDatePrefix(key) });
     }
 
     res.json({
@@ -811,48 +684,46 @@ async function startServer(): Promise<void> {
       difficultSets,
       grammarAccuracy,
       activityByDay,
-      flaggedWords: db.words.filter((w) => w.verificationStatus === 'needs_review'),
+      flaggedWords: repo.getFlaggedWords(),
       duplicateImageGroups: IMPORT_SUMMARY.duplicateImageGroups,
       importSummary: IMPORT_SUMMARY,
-      leaderboardEnabled: db.settings.leaderboardEnabled,
-      assignments: db.assignments,
-      challenges: db.challenges,
+      leaderboardEnabled: repo.getLeaderboardEnabled(),
+      assignments: repo.getAssignments(),
+      challenges: repo.getChallenges(),
     });
   });
 
   app.post('/api/teacher/vocab/sets', requireTeacher, (req, res) => {
     const title = String(req.body?.title ?? '').trim();
     const titleUz = String(req.body?.titleUz ?? title).trim();
-    const difficulty = (req.body?.difficulty === 'intermediate' || req.body?.difficulty === 'elementary'
-      ? req.body.difficulty
-      : 'beginner') as VocabularySet['difficulty'];
+    const difficulty = (
+      req.body?.difficulty === 'intermediate' || req.body?.difficulty === 'elementary'
+        ? req.body.difficulty
+        : 'beginner'
+    ) as VocabularySet['difficulty'];
 
     if (!title) {
       res.status(400).json({ error: 'To‘plam nomi majburiy.' });
       return;
     }
 
-    const nextNum = db.sets.length + 1;
+    const nextNum = repo.getSets().length + 1;
     const set: VocabularySet = {
       id: `set_custom_${crypto.randomBytes(4).toString('hex')}`,
       title,
       titleUz,
-      sourceImageFilename: 'teacher-created',
+      sourceImageFilename: 'admin-created',
       sourceImageNumber: nextNum,
       wordCount: 0,
       difficulty,
       createdAt: new Date().toISOString(),
     };
-    db.sets.push(set);
-    saveDbSync();
+    repo.createSet(set);
     res.status(201).json({ set });
   });
 
   app.delete('/api/teacher/vocab/sets/:id', requireTeacher, (req, res) => {
-    const id = req.params.id;
-    db.sets = db.sets.filter((s) => s.id !== id);
-    db.words = db.words.filter((w) => w.setId !== id);
-    saveDbSync();
+    repo.deleteSet(String(req.params.id));
     res.json({ ok: true });
   });
 
@@ -867,7 +738,7 @@ async function startServer(): Promise<void> {
       return;
     }
 
-    const targetSet = db.sets.find((s) => s.id === setId);
+    const targetSet = repo.getSetById(setId);
     if (!targetSet) {
       res.status(404).json({ error: 'Vocabulary set not found' });
       return;
@@ -890,14 +761,12 @@ async function startServer(): Promise<void> {
         uncertainFields: [],
       },
     };
-    db.words.push(word);
-    targetSet.wordCount = db.words.filter((w) => w.setId === setId).length;
-    saveDbSync();
+    repo.createWord(word);
     res.status(201).json({ word });
   });
 
   app.patch('/api/teacher/vocab/words/:id', requireTeacher, (req, res) => {
-    const word = db.words.find((w) => w.id === req.params.id);
+    const word = repo.getWordById(String(req.params.id));
     if (!word) {
       res.status(404).json({ error: 'Word not found' });
       return;
@@ -911,28 +780,28 @@ async function startServer(): Promise<void> {
     if (typeof req.body?.uzbekTranslation === 'string' && req.body.uzbekTranslation.trim()) {
       word.uzbekTranslation = req.body.uzbekTranslation.trim();
     }
-    if (req.body?.verificationStatus === 'verified' || req.body?.verificationStatus === 'needs_review') {
+    if (
+      req.body?.verificationStatus === 'verified' ||
+      req.body?.verificationStatus === 'needs_review'
+    ) {
       word.verificationStatus = req.body.verificationStatus;
     }
-    saveDbSync();
+    repo.updateWord(word);
     res.json({ word });
   });
 
   app.delete('/api/teacher/vocab/words/:id', requireTeacher, (req, res) => {
-    const word = db.words.find((w) => w.id === req.params.id);
+    const word = repo.getWordById(String(req.params.id));
     if (!word) {
       res.status(404).json({ error: 'Word not found' });
       return;
     }
-    db.words = db.words.filter((w) => w.id !== req.params.id);
-    const s = db.sets.find((item) => item.id === word.setId);
-    if (s) s.wordCount = db.words.filter((w) => w.setId === s.id).length;
-    saveDbSync();
+    repo.deleteWord(word.id);
     res.json({ ok: true });
   });
 
   app.post('/api/teacher/vocab/verify/:id', requireTeacher, (req, res) => {
-    const word = db.words.find((w) => w.id === req.params.id);
+    const word = repo.getWordById(String(req.params.id));
     if (!word) {
       res.status(404).json({ error: 'Word not found' });
       return;
@@ -940,7 +809,7 @@ async function startServer(): Promise<void> {
     word.verificationStatus = 'verified';
     word.source.uncertainFields = [];
     word.source.ocrConfidence = 'high';
-    saveDbSync();
+    repo.updateWord(word);
     res.json({ word });
   });
 
@@ -963,14 +832,12 @@ async function startServer(): Promise<void> {
       descriptionUz,
       createdAt: new Date().toISOString(),
     };
-    db.assignments.unshift(assignment);
-    saveDbSync();
+    repo.createAssignment(assignment);
     res.status(201).json({ assignment });
   });
 
   app.delete('/api/teacher/assignments/:id', requireTeacher, (req, res) => {
-    db.assignments = db.assignments.filter((a) => a.id !== req.params.id);
-    saveDbSync();
+    repo.deleteAssignment(String(req.params.id));
     res.json({ ok: true });
   });
 
@@ -996,24 +863,32 @@ async function startServer(): Promise<void> {
       period,
       createdAt: new Date().toISOString(),
     };
-    db.challenges.unshift(challenge);
-    saveDbSync();
+    repo.createChallenge(challenge);
     res.status(201).json({ challenge });
   });
 
   app.patch('/api/teacher/settings', requireTeacher, (req, res) => {
     if (typeof req.body?.leaderboardEnabled === 'boolean') {
-      db.settings.leaderboardEnabled = req.body.leaderboardEnabled;
+      repo.setLeaderboardEnabled(req.body.leaderboardEnabled);
     }
-    saveDbSync();
-    res.json({ settings: db.settings });
+    res.json({ settings: { leaderboardEnabled: repo.getLeaderboardEnabled() } });
   });
 
   app.get('/api/teacher/export/csv', requireTeacher, (_req, res) => {
-    const students = db.users.filter((u) => u.role === 'student');
-    const header = ['Name', 'Username', 'Level', 'XP', 'Streak', 'Words Learned', 'Words Mastered', 'Accuracy %', 'Last Active'];
+    const students = repo.getStudents();
+    const header = [
+      'Name',
+      'Username',
+      'Level',
+      'XP',
+      'Streak',
+      'Words Learned',
+      'Words Mastered',
+      'Accuracy %',
+      'Last Active',
+    ];
     const rows = students.map((student) => {
-      const prog = Object.values(db.progress[student.id] ?? {});
+      const prog = Object.values(repo.getWordProgressMap(student.id));
       const attempts = prog.reduce((acc, p) => acc + p.attemptCount, 0);
       const correct = prog.reduce((acc, p) => acc + p.correctCount, 0);
       const accuracy = attempts > 0 ? Math.round((correct / attempts) * 100) : 0;
@@ -1027,7 +902,9 @@ async function startServer(): Promise<void> {
         prog.filter((p) => p.status === 'mastered').length,
         accuracy,
         student.lastActiveDate || 'Never',
-      ].map(csvCell).join(',');
+      ]
+        .map(csvCell)
+        .join(',');
     });
     const csv = [header.map(csvCell).join(','), ...rows].join('\n');
     res.setHeader('Content-Type', 'text/csv; charset=utf-8');
@@ -1035,7 +912,7 @@ async function startServer(): Promise<void> {
     res.send(csv);
   });
 
-  const isProd = process.env.NODE_ENV === 'production';
+  const isProd = process.argv.includes('--prod');
   if (!isProd) {
     const vite = await createViteServer({
       server: { middlewareMode: true },
@@ -1050,9 +927,8 @@ async function startServer(): Promise<void> {
     });
   }
 
-  const port = Number(process.env.PORT ?? 3000);
-  app.listen(port, '0.0.0.0', () => {
-    console.log(`VOCABVERSE server running on http://localhost:${port}`);
+  app.listen(SERVER_PORT, '0.0.0.0', () => {
+    console.log(`VOCABVERSE server running on http://localhost:${SERVER_PORT} (SQLite: ${SQLITE_PATH})`);
   });
 }
 
