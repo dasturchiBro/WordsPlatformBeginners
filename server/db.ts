@@ -86,8 +86,8 @@ interface LegacyJsonDb {
   settings?: { leaderboardEnabled?: boolean };
 }
 
-export const DB_DIR = path.join(process.cwd(), 'data', 'db');
-export const SQLITE_PATH = path.join(DB_DIR, 'vocabverse.sqlite');
+export const DB_DIR = process.env.DB_DIR || path.join(process.cwd(), 'data', 'db');
+export const SQLITE_PATH = process.env.SQLITE_PATH || path.join(DB_DIR, 'vocabverse.sqlite');
 const LEGACY_JSON_PATH = path.join(DB_DIR, 'store.json');
 
 export function hashPassword(password: string): string {

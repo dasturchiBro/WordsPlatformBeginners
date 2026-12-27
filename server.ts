@@ -24,7 +24,7 @@ import type {
 } from './src/types/vocabverse.ts';
 
 const SESSION_COOKIE = 'vv_session';
-const SERVER_PORT = 3000;
+const SERVER_PORT = Number(process.env.PORT) || 3000;
 
 function todayKey(d: Date = new Date()): string {
   return d.toISOString().slice(0, 10);
